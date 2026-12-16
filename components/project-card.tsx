@@ -17,7 +17,7 @@ export default function ProjectCard({ project }: { project: Project }) {
               alt={project.coverImage.alt}
               fill
               sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw"
-              className="object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transform-none"
+              className="object-cover transition-transform duration-500 group-active:scale-105 motion-reduce:transform-none"
             />
           ) : (
             <span className="flex h-full items-center justify-center font-display text-2xl text-forest/60">
