@@ -10,6 +10,8 @@ import type { Project } from "@/lib/projects";
 import { CATEGORIES, categoryLabel } from "@/lib/site";
 
 const PARAM = "projekat";
+type Panel = "podaci" | "fotografije";
+
 const UNSAVED_MESSAGE = "Imate nesačuvane izmene. Da li želite da ih odbacite?";
 
 export default function AdminDashboard({ projects }: { projects: Project[] }) {
@@ -22,6 +24,7 @@ export default function AdminDashboard({ projects }: { projects: Project[] }) {
   const [dirty, setDirty] = useState(false);
   const [query, setQuery] = useState("");
   const [categoryFilter, setCategoryFilter] = useState<string>("");
+  const [panel, setPanel] = useState<Panel>("podaci");
 
   const sorted = useMemo(
     () => [...projects].sort((a, b) => a.title.localeCompare(b.title, "sr")),
@@ -57,6 +60,7 @@ export default function AdminDashboard({ projects }: { projects: Project[] }) {
     if (!confirmLeave()) return;
     setDirty(false);
     setCreating(false);
+    setPanel("podaci");
     const params = new URLSearchParams(searchParams.toString());
     if (id) params.set(PARAM, id);
     else params.delete(PARAM);
@@ -216,14 +220,47 @@ export default function AdminDashboard({ projects }: { projects: Project[] }) {
                   Imate nesačuvane izmene.
                 </p>
               )}
-              <ProjectForm
-                key={selected.id}
-                project={selected}
-                onSaved={() => handleSaved(selected.id)}
-                onDeleted={handleDeleted}
-                onDirtyChange={setDirty}
-              />
-              <ImageManager key={selected.id} project={selected} />
+              <div role="tablist" aria-label="Deo za uređivanje projekta" className="flex gap-2 border-b border-forest/10">
+                {(
+                  [
+                    { id: "podaci", label: "Podaci o projektu" },
+                    { id: "fotografije", label: `Fotografije (${selected.images.length})` },
+                  ] as const
+                ).map((tab) => {
+                  const active = panel === tab.id;
+                  return (
+                    <button
+                      key={tab.id}
+                      type="button"
+                      role="tab"
+                      id={`tab-${tab.id}`}
+                      aria-selected={active}
+                      aria-controls={`panel-${tab.id}`}
+                      onClick={() => setPanel(tab.id)}
+                      className={`-mb-px rounded-t-xl border-b-2 px-5 py-3 text-sm font-semibold transition-colors ${
+                        active
+                          ? "border-gold text-forest"
+                          : "border-transparent text-stone hover:text-forest"
+                      }`}
+                    >
+                      {tab.label}
+                    </button>
+                  );
+                })}
+              </div>
+              <div role="tabpanel" id={`panel-${panel}`} aria-labelledby={`tab-${panel}`}>
+                {panel === "podaci" ? (
+                  <ProjectForm
+                    key={selected.id}
+                    project={selected}
+                    onSaved={() => handleSaved(selected.id)}
+                    onDeleted={handleDeleted}
+                    onDirtyChange={setDirty}
+                  />
+                ) : (
+                  <ImageManager key={selected.id} project={selected} />
+                )}
+              </div>
             </>
           ) : (
             <div className="rounded-2xl bg-paper p-10 text-center ring-1 ring-forest/10">
