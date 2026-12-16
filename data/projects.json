@@ -1,0 +1,2068 @@
+{
+  "projects": [
+    {
+      "id": "application",
+      "title": "Application",
+      "category": "poslovni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/application/cover.jpg",
+        "alt": "Application – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/application/01.jpg",
+          "alt": "Application – fotografija 1"
+        },
+        {
+          "src": "/projects/application/02.jpg",
+          "alt": "Application – fotografija 2"
+        },
+        {
+          "src": "/projects/application/03.jpg",
+          "alt": "Application – fotografija 3"
+        },
+        {
+          "src": "/projects/application/04.jpg",
+          "alt": "Application – fotografija 4"
+        },
+        {
+          "src": "/projects/application/05.jpg",
+          "alt": "Application – fotografija 5"
+        },
+        {
+          "src": "/projects/application/06.jpg",
+          "alt": "Application – fotografija 6"
+        },
+        {
+          "src": "/projects/application/07.jpg",
+          "alt": "Application – fotografija 7"
+        },
+        {
+          "src": "/projects/application/08.jpg",
+          "alt": "Application – fotografija 8"
+        }
+      ]
+    },
+    {
+      "id": "balzak",
+      "title": "Balzak",
+      "category": "poslovni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/balzak/cover.jpg",
+        "alt": "Balzak – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/balzak/01.jpg",
+          "alt": "Balzak – fotografija 1"
+        },
+        {
+          "src": "/projects/balzak/02.jpg",
+          "alt": "Balzak – fotografija 2"
+        },
+        {
+          "src": "/projects/balzak/03.jpg",
+          "alt": "Balzak – fotografija 3"
+        },
+        {
+          "src": "/projects/balzak/04.jpg",
+          "alt": "Balzak – fotografija 4"
+        },
+        {
+          "src": "/projects/balzak/05.jpg",
+          "alt": "Balzak – fotografija 5"
+        }
+      ]
+    },
+    {
+      "id": "jugoslovensko-dramsko-pozoriste",
+      "title": "Jugoslovensko dramsko pozorište",
+      "category": "poslovni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/jugoslovensko-dramsko-pozoriste/cover.jpg",
+        "alt": "Jugoslovensko dramsko pozorište – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/jugoslovensko-dramsko-pozoriste/01.jpg",
+          "alt": "Jugoslovensko dramsko pozorište – fotografija 1"
+        },
+        {
+          "src": "/projects/jugoslovensko-dramsko-pozoriste/02.jpg",
+          "alt": "Jugoslovensko dramsko pozorište – fotografija 2"
+        },
+        {
+          "src": "/projects/jugoslovensko-dramsko-pozoriste/03.jpg",
+          "alt": "Jugoslovensko dramsko pozorište – fotografija 3"
+        },
+        {
+          "src": "/projects/jugoslovensko-dramsko-pozoriste/04.jpg",
+          "alt": "Jugoslovensko dramsko pozorište – fotografija 4"
+        },
+        {
+          "src": "/projects/jugoslovensko-dramsko-pozoriste/05.jpg",
+          "alt": "Jugoslovensko dramsko pozorište – fotografija 5"
+        },
+        {
+          "src": "/projects/jugoslovensko-dramsko-pozoriste/06.jpg",
+          "alt": "Jugoslovensko dramsko pozorište – fotografija 6"
+        },
+        {
+          "src": "/projects/jugoslovensko-dramsko-pozoriste/07.jpg",
+          "alt": "Jugoslovensko dramsko pozorište – fotografija 7"
+        },
+        {
+          "src": "/projects/jugoslovensko-dramsko-pozoriste/08.jpg",
+          "alt": "Jugoslovensko dramsko pozorište – fotografija 8"
+        }
+      ]
+    },
+    {
+      "id": "public",
+      "title": "Public",
+      "category": "poslovni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/public/cover.jpg",
+        "alt": "Public – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/public/01.jpg",
+          "alt": "Public – fotografija 1"
+        },
+        {
+          "src": "/projects/public/02.jpg",
+          "alt": "Public – fotografija 2"
+        },
+        {
+          "src": "/projects/public/03.jpg",
+          "alt": "Public – fotografija 3"
+        },
+        {
+          "src": "/projects/public/04.jpg",
+          "alt": "Public – fotografija 4"
+        },
+        {
+          "src": "/projects/public/05.jpg",
+          "alt": "Public – fotografija 5"
+        },
+        {
+          "src": "/projects/public/06.jpg",
+          "alt": "Public – fotografija 6"
+        },
+        {
+          "src": "/projects/public/07.jpg",
+          "alt": "Public – fotografija 7"
+        },
+        {
+          "src": "/projects/public/08.jpg",
+          "alt": "Public – fotografija 8"
+        },
+        {
+          "src": "/projects/public/09.jpg",
+          "alt": "Public – fotografija 9"
+        },
+        {
+          "src": "/projects/public/10.jpg",
+          "alt": "Public – fotografija 10"
+        },
+        {
+          "src": "/projects/public/11.jpg",
+          "alt": "Public – fotografija 11"
+        },
+        {
+          "src": "/projects/public/12.jpg",
+          "alt": "Public – fotografija 12"
+        },
+        {
+          "src": "/projects/public/13.jpg",
+          "alt": "Public – fotografija 13"
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "title": "MAPA",
+      "category": "poslovni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/mapa/cover.jpg",
+        "alt": "MAPA – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/mapa/01.jpg",
+          "alt": "MAPA – fotografija 1"
+        },
+        {
+          "src": "/projects/mapa/02.jpg",
+          "alt": "MAPA – fotografija 2"
+        },
+        {
+          "src": "/projects/mapa/03.jpg",
+          "alt": "MAPA – fotografija 3"
+        },
+        {
+          "src": "/projects/mapa/04.jpg",
+          "alt": "MAPA – fotografija 4"
+        },
+        {
+          "src": "/projects/mapa/05.jpg",
+          "alt": "MAPA – fotografija 5"
+        },
+        {
+          "src": "/projects/mapa/06.jpg",
+          "alt": "MAPA – fotografija 6"
+        },
+        {
+          "src": "/projects/mapa/07.jpg",
+          "alt": "MAPA – fotografija 7"
+        },
+        {
+          "src": "/projects/mapa/08.jpg",
+          "alt": "MAPA – fotografija 8"
+        },
+        {
+          "src": "/projects/mapa/09.jpg",
+          "alt": "MAPA – fotografija 9"
+        },
+        {
+          "src": "/projects/mapa/10.jpg",
+          "alt": "MAPA – fotografija 10"
+        },
+        {
+          "src": "/projects/mapa/11.jpg",
+          "alt": "MAPA – fotografija 11"
+        },
+        {
+          "src": "/projects/mapa/12.jpg",
+          "alt": "MAPA – fotografija 12"
+        },
+        {
+          "src": "/projects/mapa/13.jpg",
+          "alt": "MAPA – fotografija 13"
+        },
+        {
+          "src": "/projects/mapa/14.jpg",
+          "alt": "MAPA – fotografija 14"
+        },
+        {
+          "src": "/projects/mapa/15.jpg",
+          "alt": "MAPA – fotografija 15"
+        },
+        {
+          "src": "/projects/mapa/16.jpg",
+          "alt": "MAPA – fotografija 16"
+        },
+        {
+          "src": "/projects/mapa/17.jpg",
+          "alt": "MAPA – fotografija 17"
+        },
+        {
+          "src": "/projects/mapa/18.jpg",
+          "alt": "MAPA – fotografija 18"
+        },
+        {
+          "src": "/projects/mapa/19.jpg",
+          "alt": "MAPA – fotografija 19"
+        },
+        {
+          "src": "/projects/mapa/20.jpg",
+          "alt": "MAPA – fotografija 20"
+        },
+        {
+          "src": "/projects/mapa/21.jpg",
+          "alt": "MAPA – fotografija 21"
+        },
+        {
+          "src": "/projects/mapa/22.jpg",
+          "alt": "MAPA – fotografija 22"
+        },
+        {
+          "src": "/projects/mapa/23.jpg",
+          "alt": "MAPA – fotografija 23"
+        },
+        {
+          "src": "/projects/mapa/24.jpg",
+          "alt": "MAPA – fotografija 24"
+        },
+        {
+          "src": "/projects/mapa/25.jpg",
+          "alt": "MAPA – fotografija 25"
+        },
+        {
+          "src": "/projects/mapa/26.jpg",
+          "alt": "MAPA – fotografija 26"
+        },
+        {
+          "src": "/projects/mapa/27.jpg",
+          "alt": "MAPA – fotografija 27"
+        }
+      ]
+    },
+    {
+      "id": "mcdonalds-rakovica",
+      "title": "McDonald's Rakovica",
+      "category": "poslovni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/mcdonalds-rakovica/cover.jpg",
+        "alt": "McDonald's Rakovica – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/mcdonalds-rakovica/01.jpg",
+          "alt": "McDonald's Rakovica – fotografija 1"
+        },
+        {
+          "src": "/projects/mcdonalds-rakovica/02.jpg",
+          "alt": "McDonald's Rakovica – fotografija 2"
+        },
+        {
+          "src": "/projects/mcdonalds-rakovica/03.jpg",
+          "alt": "McDonald's Rakovica – fotografija 3"
+        },
+        {
+          "src": "/projects/mcdonalds-rakovica/04.jpg",
+          "alt": "McDonald's Rakovica – fotografija 4"
+        },
+        {
+          "src": "/projects/mcdonalds-rakovica/05.jpg",
+          "alt": "McDonald's Rakovica – fotografija 5"
+        },
+        {
+          "src": "/projects/mcdonalds-rakovica/06.jpg",
+          "alt": "McDonald's Rakovica – fotografija 6"
+        },
+        {
+          "src": "/projects/mcdonalds-rakovica/07.jpg",
+          "alt": "McDonald's Rakovica – fotografija 7"
+        },
+        {
+          "src": "/projects/mcdonalds-rakovica/08.jpg",
+          "alt": "McDonald's Rakovica – fotografija 8"
+        },
+        {
+          "src": "/projects/mcdonalds-rakovica/09.jpg",
+          "alt": "McDonald's Rakovica – fotografija 9"
+        },
+        {
+          "src": "/projects/mcdonalds-rakovica/10.jpg",
+          "alt": "McDonald's Rakovica – fotografija 10"
+        },
+        {
+          "src": "/projects/mcdonalds-rakovica/11.jpg",
+          "alt": "McDonald's Rakovica – fotografija 11"
+        },
+        {
+          "src": "/projects/mcdonalds-rakovica/12.jpg",
+          "alt": "McDonald's Rakovica – fotografija 12"
+        },
+        {
+          "src": "/projects/mcdonalds-rakovica/13.jpg",
+          "alt": "McDonald's Rakovica – fotografija 13"
+        },
+        {
+          "src": "/projects/mcdonalds-rakovica/14.jpg",
+          "alt": "McDonald's Rakovica – fotografija 14"
+        },
+        {
+          "src": "/projects/mcdonalds-rakovica/15.jpg",
+          "alt": "McDonald's Rakovica – fotografija 15"
+        },
+        {
+          "src": "/projects/mcdonalds-rakovica/16.jpg",
+          "alt": "McDonald's Rakovica – fotografija 16"
+        }
+      ]
+    },
+    {
+      "id": "mcdonalds-time-out",
+      "title": "McDonald's Time Out",
+      "category": "poslovni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/mcdonalds-time-out/cover.jpg",
+        "alt": "McDonald's Time Out – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/mcdonalds-time-out/01.jpg",
+          "alt": "McDonald's Time Out – fotografija 1"
+        },
+        {
+          "src": "/projects/mcdonalds-time-out/02.jpg",
+          "alt": "McDonald's Time Out – fotografija 2"
+        },
+        {
+          "src": "/projects/mcdonalds-time-out/03.jpg",
+          "alt": "McDonald's Time Out – fotografija 3"
+        },
+        {
+          "src": "/projects/mcdonalds-time-out/04.jpg",
+          "alt": "McDonald's Time Out – fotografija 4"
+        },
+        {
+          "src": "/projects/mcdonalds-time-out/05.jpg",
+          "alt": "McDonald's Time Out – fotografija 5"
+        },
+        {
+          "src": "/projects/mcdonalds-time-out/06.jpg",
+          "alt": "McDonald's Time Out – fotografija 6"
+        },
+        {
+          "src": "/projects/mcdonalds-time-out/07.jpg",
+          "alt": "McDonald's Time Out – fotografija 7"
+        },
+        {
+          "src": "/projects/mcdonalds-time-out/08.jpg",
+          "alt": "McDonald's Time Out – fotografija 8"
+        },
+        {
+          "src": "/projects/mcdonalds-time-out/09.jpg",
+          "alt": "McDonald's Time Out – fotografija 9"
+        }
+      ]
+    },
+    {
+      "id": "mcdonalds-novi-sad",
+      "title": "McDonald's Novi Sad",
+      "category": "poslovni",
+      "year": 2010,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/mcdonalds-novi-sad/cover.jpg",
+        "alt": "McDonald's Novi Sad – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/mcdonalds-novi-sad/01.jpg",
+          "alt": "McDonald's Novi Sad – fotografija 1"
+        },
+        {
+          "src": "/projects/mcdonalds-novi-sad/02.jpg",
+          "alt": "McDonald's Novi Sad – fotografija 2"
+        },
+        {
+          "src": "/projects/mcdonalds-novi-sad/03.jpg",
+          "alt": "McDonald's Novi Sad – fotografija 3"
+        },
+        {
+          "src": "/projects/mcdonalds-novi-sad/04.jpg",
+          "alt": "McDonald's Novi Sad – fotografija 4"
+        },
+        {
+          "src": "/projects/mcdonalds-novi-sad/05.jpg",
+          "alt": "McDonald's Novi Sad – fotografija 5"
+        },
+        {
+          "src": "/projects/mcdonalds-novi-sad/06.jpg",
+          "alt": "McDonald's Novi Sad – fotografija 6"
+        },
+        {
+          "src": "/projects/mcdonalds-novi-sad/07.jpg",
+          "alt": "McDonald's Novi Sad – fotografija 7"
+        },
+        {
+          "src": "/projects/mcdonalds-novi-sad/08.jpg",
+          "alt": "McDonald's Novi Sad – fotografija 8"
+        },
+        {
+          "src": "/projects/mcdonalds-novi-sad/09.jpg",
+          "alt": "McDonald's Novi Sad – fotografija 9"
+        },
+        {
+          "src": "/projects/mcdonalds-novi-sad/10.jpg",
+          "alt": "McDonald's Novi Sad – fotografija 10"
+        },
+        {
+          "src": "/projects/mcdonalds-novi-sad/11.jpg",
+          "alt": "McDonald's Novi Sad – fotografija 11"
+        },
+        {
+          "src": "/projects/mcdonalds-novi-sad/12.jpg",
+          "alt": "McDonald's Novi Sad – fotografija 12"
+        },
+        {
+          "src": "/projects/mcdonalds-novi-sad/13.jpg",
+          "alt": "McDonald's Novi Sad – fotografija 13"
+        },
+        {
+          "src": "/projects/mcdonalds-novi-sad/14.jpg",
+          "alt": "McDonald's Novi Sad – fotografija 14"
+        },
+        {
+          "src": "/projects/mcdonalds-novi-sad/15.jpg",
+          "alt": "McDonald's Novi Sad – fotografija 15"
+        }
+      ]
+    },
+    {
+      "id": "mcdonalds-velika-plana",
+      "title": "McDonald's Velika Plana",
+      "category": "poslovni",
+      "year": 2011,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/mcdonalds-velika-plana/cover.jpg",
+        "alt": "McDonald's Velika Plana – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/mcdonalds-velika-plana/01.jpg",
+          "alt": "McDonald's Velika Plana – fotografija 1"
+        },
+        {
+          "src": "/projects/mcdonalds-velika-plana/02.jpg",
+          "alt": "McDonald's Velika Plana – fotografija 2"
+        },
+        {
+          "src": "/projects/mcdonalds-velika-plana/03.jpg",
+          "alt": "McDonald's Velika Plana – fotografija 3"
+        },
+        {
+          "src": "/projects/mcdonalds-velika-plana/04.jpg",
+          "alt": "McDonald's Velika Plana – fotografija 4"
+        },
+        {
+          "src": "/projects/mcdonalds-velika-plana/05.jpg",
+          "alt": "McDonald's Velika Plana – fotografija 5"
+        },
+        {
+          "src": "/projects/mcdonalds-velika-plana/06.jpg",
+          "alt": "McDonald's Velika Plana – fotografija 6"
+        },
+        {
+          "src": "/projects/mcdonalds-velika-plana/07.jpg",
+          "alt": "McDonald's Velika Plana – fotografija 7"
+        },
+        {
+          "src": "/projects/mcdonalds-velika-plana/08.jpg",
+          "alt": "McDonald's Velika Plana – fotografija 8"
+        },
+        {
+          "src": "/projects/mcdonalds-velika-plana/09.jpg",
+          "alt": "McDonald's Velika Plana – fotografija 9"
+        },
+        {
+          "src": "/projects/mcdonalds-velika-plana/10.jpg",
+          "alt": "McDonald's Velika Plana – fotografija 10"
+        },
+        {
+          "src": "/projects/mcdonalds-velika-plana/11.jpg",
+          "alt": "McDonald's Velika Plana – fotografija 11"
+        },
+        {
+          "src": "/projects/mcdonalds-velika-plana/12.jpg",
+          "alt": "McDonald's Velika Plana – fotografija 12"
+        },
+        {
+          "src": "/projects/mcdonalds-velika-plana/13.jpg",
+          "alt": "McDonald's Velika Plana – fotografija 13"
+        },
+        {
+          "src": "/projects/mcdonalds-velika-plana/14.jpg",
+          "alt": "McDonald's Velika Plana – fotografija 14"
+        },
+        {
+          "src": "/projects/mcdonalds-velika-plana/15.jpg",
+          "alt": "McDonald's Velika Plana – fotografija 15"
+        }
+      ]
+    },
+    {
+      "id": "sun-moon-and-stars",
+      "title": "Sun Moon & Stars, Nušićeva",
+      "category": "poslovni",
+      "year": 2011,
+      "description": "",
+      "featured": true,
+      "coverImage": {
+        "src": "/projects/sun-moon-and-stars/cover.jpg",
+        "alt": "Sun Moon & Stars, Nušićeva – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/sun-moon-and-stars/01.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 1"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/02.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 2"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/03.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 3"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/04.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 4"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/05.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 5"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/06.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 6"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/07.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 7"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/08.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 8"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/09.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 9"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/10.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 10"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/11.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 11"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/12.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 12"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/13.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 13"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/14.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 14"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/15.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 15"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/16.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 16"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/17.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 17"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/18.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 18"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/19.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 19"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/20.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 20"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/21.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 21"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/22.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 22"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/23.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 23"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/24.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 24"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/25.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 25"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/26.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 26"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/27.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 27"
+        },
+        {
+          "src": "/projects/sun-moon-and-stars/28.jpg",
+          "alt": "Sun Moon & Stars, Nušićeva – fotografija 28"
+        }
+      ]
+    },
+    {
+      "id": "restoran-biber",
+      "title": "Restoran Biber, Novi Beograd",
+      "category": "poslovni",
+      "year": 2012,
+      "description": "",
+      "featured": true,
+      "coverImage": {
+        "src": "/projects/restoran-biber/cover.jpg",
+        "alt": "Restoran Biber, Novi Beograd – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/restoran-biber/01.jpg",
+          "alt": "Restoran Biber, Novi Beograd – fotografija 1"
+        },
+        {
+          "src": "/projects/restoran-biber/02.jpg",
+          "alt": "Restoran Biber, Novi Beograd – fotografija 2"
+        },
+        {
+          "src": "/projects/restoran-biber/03.jpg",
+          "alt": "Restoran Biber, Novi Beograd – fotografija 3"
+        },
+        {
+          "src": "/projects/restoran-biber/04.jpg",
+          "alt": "Restoran Biber, Novi Beograd – fotografija 4"
+        },
+        {
+          "src": "/projects/restoran-biber/05.jpg",
+          "alt": "Restoran Biber, Novi Beograd – fotografija 5"
+        }
+      ]
+    },
+    {
+      "id": "truck-stop-tomy",
+      "title": "Truck Stop Tomy Restoran, Šimanovci",
+      "category": "poslovni",
+      "year": 2012,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/truck-stop-tomy/cover.jpg",
+        "alt": "Truck Stop Tomy Restoran, Šimanovci – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/truck-stop-tomy/01.jpg",
+          "alt": "Truck Stop Tomy Restoran, Šimanovci – fotografija 1"
+        },
+        {
+          "src": "/projects/truck-stop-tomy/02.jpg",
+          "alt": "Truck Stop Tomy Restoran, Šimanovci – fotografija 2"
+        },
+        {
+          "src": "/projects/truck-stop-tomy/03.jpg",
+          "alt": "Truck Stop Tomy Restoran, Šimanovci – fotografija 3"
+        },
+        {
+          "src": "/projects/truck-stop-tomy/04.jpg",
+          "alt": "Truck Stop Tomy Restoran, Šimanovci – fotografija 4"
+        },
+        {
+          "src": "/projects/truck-stop-tomy/05.jpg",
+          "alt": "Truck Stop Tomy Restoran, Šimanovci – fotografija 5"
+        },
+        {
+          "src": "/projects/truck-stop-tomy/06.jpg",
+          "alt": "Truck Stop Tomy Restoran, Šimanovci – fotografija 6"
+        },
+        {
+          "src": "/projects/truck-stop-tomy/07.jpg",
+          "alt": "Truck Stop Tomy Restoran, Šimanovci – fotografija 7"
+        },
+        {
+          "src": "/projects/truck-stop-tomy/08.jpg",
+          "alt": "Truck Stop Tomy Restoran, Šimanovci – fotografija 8"
+        },
+        {
+          "src": "/projects/truck-stop-tomy/09.jpg",
+          "alt": "Truck Stop Tomy Restoran, Šimanovci – fotografija 9"
+        },
+        {
+          "src": "/projects/truck-stop-tomy/10.jpg",
+          "alt": "Truck Stop Tomy Restoran, Šimanovci – fotografija 10"
+        },
+        {
+          "src": "/projects/truck-stop-tomy/11.jpg",
+          "alt": "Truck Stop Tomy Restoran, Šimanovci – fotografija 11"
+        },
+        {
+          "src": "/projects/truck-stop-tomy/12.jpg",
+          "alt": "Truck Stop Tomy Restoran, Šimanovci – fotografija 12"
+        },
+        {
+          "src": "/projects/truck-stop-tomy/13.jpg",
+          "alt": "Truck Stop Tomy Restoran, Šimanovci – fotografija 13"
+        },
+        {
+          "src": "/projects/truck-stop-tomy/14.jpg",
+          "alt": "Truck Stop Tomy Restoran, Šimanovci – fotografija 14"
+        }
+      ]
+    },
+    {
+      "id": "kod-nane",
+      "title": "Prodavnica zdrave hrane – Kod Nane",
+      "category": "poslovni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/kod-nane/cover.jpg",
+        "alt": "Prodavnica zdrave hrane – Kod Nane – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/kod-nane/01.jpg",
+          "alt": "Prodavnica zdrave hrane – Kod Nane – fotografija 1"
+        },
+        {
+          "src": "/projects/kod-nane/02.jpg",
+          "alt": "Prodavnica zdrave hrane – Kod Nane – fotografija 2"
+        },
+        {
+          "src": "/projects/kod-nane/03.jpg",
+          "alt": "Prodavnica zdrave hrane – Kod Nane – fotografija 3"
+        },
+        {
+          "src": "/projects/kod-nane/04.jpg",
+          "alt": "Prodavnica zdrave hrane – Kod Nane – fotografija 4"
+        },
+        {
+          "src": "/projects/kod-nane/05.jpg",
+          "alt": "Prodavnica zdrave hrane – Kod Nane – fotografija 5"
+        }
+      ]
+    },
+    {
+      "id": "voulez-vous-etage",
+      "title": "Restoran Voulez-Vous, Etage",
+      "category": "poslovni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/voulez-vous-etage/cover.jpg",
+        "alt": "Restoran Voulez-Vous, Etage – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/voulez-vous-etage/01.jpg",
+          "alt": "Restoran Voulez-Vous, Etage – fotografija 1"
+        },
+        {
+          "src": "/projects/voulez-vous-etage/02.jpg",
+          "alt": "Restoran Voulez-Vous, Etage – fotografija 2"
+        },
+        {
+          "src": "/projects/voulez-vous-etage/03.jpg",
+          "alt": "Restoran Voulez-Vous, Etage – fotografija 3"
+        },
+        {
+          "src": "/projects/voulez-vous-etage/04.jpg",
+          "alt": "Restoran Voulez-Vous, Etage – fotografija 4"
+        },
+        {
+          "src": "/projects/voulez-vous-etage/05.jpg",
+          "alt": "Restoran Voulez-Vous, Etage – fotografija 5"
+        },
+        {
+          "src": "/projects/voulez-vous-etage/06.jpg",
+          "alt": "Restoran Voulez-Vous, Etage – fotografija 6"
+        }
+      ]
+    },
+    {
+      "id": "savanova",
+      "title": "Restoran Savanova",
+      "category": "poslovni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/savanova/cover.jpg",
+        "alt": "Restoran Savanova – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/savanova/01.jpg",
+          "alt": "Restoran Savanova – fotografija 1"
+        },
+        {
+          "src": "/projects/savanova/02.jpg",
+          "alt": "Restoran Savanova – fotografija 2"
+        },
+        {
+          "src": "/projects/savanova/03.jpg",
+          "alt": "Restoran Savanova – fotografija 3"
+        },
+        {
+          "src": "/projects/savanova/04.jpg",
+          "alt": "Restoran Savanova – fotografija 4"
+        },
+        {
+          "src": "/projects/savanova/05.jpg",
+          "alt": "Restoran Savanova – fotografija 5"
+        },
+        {
+          "src": "/projects/savanova/06.jpg",
+          "alt": "Restoran Savanova – fotografija 6"
+        },
+        {
+          "src": "/projects/savanova/07.jpg",
+          "alt": "Restoran Savanova – fotografija 7"
+        },
+        {
+          "src": "/projects/savanova/08.jpg",
+          "alt": "Restoran Savanova – fotografija 8"
+        }
+      ]
+    },
+    {
+      "id": "beogradska-zadruga",
+      "title": "Zgrada Beogradske zadruge",
+      "category": "poslovni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/beogradska-zadruga/cover.jpg",
+        "alt": "Zgrada Beogradske zadruge – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/beogradska-zadruga/01.jpg",
+          "alt": "Zgrada Beogradske zadruge – fotografija 1"
+        },
+        {
+          "src": "/projects/beogradska-zadruga/02.jpg",
+          "alt": "Zgrada Beogradske zadruge – fotografija 2"
+        },
+        {
+          "src": "/projects/beogradska-zadruga/03.jpg",
+          "alt": "Zgrada Beogradske zadruge – fotografija 3"
+        },
+        {
+          "src": "/projects/beogradska-zadruga/04.jpg",
+          "alt": "Zgrada Beogradske zadruge – fotografija 4"
+        },
+        {
+          "src": "/projects/beogradska-zadruga/05.jpg",
+          "alt": "Zgrada Beogradske zadruge – fotografija 5"
+        },
+        {
+          "src": "/projects/beogradska-zadruga/06.jpg",
+          "alt": "Zgrada Beogradske zadruge – fotografija 6"
+        },
+        {
+          "src": "/projects/beogradska-zadruga/07.jpg",
+          "alt": "Zgrada Beogradske zadruge – fotografija 7"
+        },
+        {
+          "src": "/projects/beogradska-zadruga/08.jpg",
+          "alt": "Zgrada Beogradske zadruge – fotografija 8"
+        },
+        {
+          "src": "/projects/beogradska-zadruga/09.jpg",
+          "alt": "Zgrada Beogradske zadruge – fotografija 9"
+        },
+        {
+          "src": "/projects/beogradska-zadruga/10.jpg",
+          "alt": "Zgrada Beogradske zadruge – fotografija 10"
+        },
+        {
+          "src": "/projects/beogradska-zadruga/11.jpg",
+          "alt": "Zgrada Beogradske zadruge – fotografija 11"
+        },
+        {
+          "src": "/projects/beogradska-zadruga/12.jpg",
+          "alt": "Zgrada Beogradske zadruge – fotografija 12"
+        },
+        {
+          "src": "/projects/beogradska-zadruga/13.jpg",
+          "alt": "Zgrada Beogradske zadruge – fotografija 13"
+        },
+        {
+          "src": "/projects/beogradska-zadruga/14.jpg",
+          "alt": "Zgrada Beogradske zadruge – fotografija 14"
+        },
+        {
+          "src": "/projects/beogradska-zadruga/15.jpg",
+          "alt": "Zgrada Beogradske zadruge – fotografija 15"
+        }
+      ]
+    },
+    {
+      "id": "garnitura",
+      "title": "Garnitura",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/garnitura/cover.jpg",
+        "alt": "Garnitura – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/garnitura/01.jpg",
+          "alt": "Garnitura – fotografija 1"
+        },
+        {
+          "src": "/projects/garnitura/02.jpg",
+          "alt": "Garnitura – fotografija 2"
+        },
+        {
+          "src": "/projects/garnitura/03.jpg",
+          "alt": "Garnitura – fotografija 3"
+        }
+      ]
+    },
+    {
+      "id": "hi-fi-polica",
+      "title": "HI-FI polica",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/hi-fi-polica/cover.jpg",
+        "alt": "HI-FI polica – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/hi-fi-polica/01.jpg",
+          "alt": "HI-FI polica – fotografija 1"
+        },
+        {
+          "src": "/projects/hi-fi-polica/02.jpg",
+          "alt": "HI-FI polica – fotografija 2"
+        },
+        {
+          "src": "/projects/hi-fi-polica/03.jpg",
+          "alt": "HI-FI polica – fotografija 3"
+        }
+      ]
+    },
+    {
+      "id": "kuhinja",
+      "title": "Kuhinja",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/kuhinja/cover.jpg",
+        "alt": "Kuhinja – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/kuhinja/01.jpg",
+          "alt": "Kuhinja – fotografija 1"
+        },
+        {
+          "src": "/projects/kuhinja/02.jpg",
+          "alt": "Kuhinja – fotografija 2"
+        }
+      ]
+    },
+    {
+      "id": "senjak-kuca",
+      "title": "Senjak, kuća",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/senjak-kuca/cover.jpg",
+        "alt": "Senjak, kuća – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/senjak-kuca/01.jpg",
+          "alt": "Senjak, kuća – fotografija 1"
+        },
+        {
+          "src": "/projects/senjak-kuca/02.jpg",
+          "alt": "Senjak, kuća – fotografija 2"
+        },
+        {
+          "src": "/projects/senjak-kuca/03.jpg",
+          "alt": "Senjak, kuća – fotografija 3"
+        },
+        {
+          "src": "/projects/senjak-kuca/04.jpg",
+          "alt": "Senjak, kuća – fotografija 4"
+        }
+      ]
+    },
+    {
+      "id": "stan",
+      "title": "Stan",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/stan/cover.jpg",
+        "alt": "Stan – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/stan/cover.jpg",
+          "alt": "Stan – fotografija 1"
+        }
+      ]
+    },
+    {
+      "id": "sto",
+      "title": "Sto",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/sto/cover.jpg",
+        "alt": "Sto – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/sto/01.jpg",
+          "alt": "Sto – fotografija 1"
+        },
+        {
+          "src": "/projects/sto/02.jpg",
+          "alt": "Sto – fotografija 2"
+        },
+        {
+          "src": "/projects/sto/03.jpg",
+          "alt": "Sto – fotografija 3"
+        }
+      ]
+    },
+    {
+      "id": "kuca-na-lekinom-brdu",
+      "title": "Kuća na Lekinom brdu",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/kuca-na-lekinom-brdu/cover.jpg",
+        "alt": "Kuća na Lekinom brdu – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/kuca-na-lekinom-brdu/01.jpg",
+          "alt": "Kuća na Lekinom brdu – fotografija 1"
+        },
+        {
+          "src": "/projects/kuca-na-lekinom-brdu/02.jpg",
+          "alt": "Kuća na Lekinom brdu – fotografija 2"
+        },
+        {
+          "src": "/projects/kuca-na-lekinom-brdu/03.jpg",
+          "alt": "Kuća na Lekinom brdu – fotografija 3"
+        },
+        {
+          "src": "/projects/kuca-na-lekinom-brdu/04.jpg",
+          "alt": "Kuća na Lekinom brdu – fotografija 4"
+        },
+        {
+          "src": "/projects/kuca-na-lekinom-brdu/05.jpg",
+          "alt": "Kuća na Lekinom brdu – fotografija 5"
+        },
+        {
+          "src": "/projects/kuca-na-lekinom-brdu/06.jpg",
+          "alt": "Kuća na Lekinom brdu – fotografija 6"
+        },
+        {
+          "src": "/projects/kuca-na-lekinom-brdu/07.jpg",
+          "alt": "Kuća na Lekinom brdu – fotografija 7"
+        }
+      ]
+    },
+    {
+      "id": "sto-na-terasi-neimar",
+      "title": "Sto na terasi, Neimar",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/sto-na-terasi-neimar/cover.jpg",
+        "alt": "Sto na terasi, Neimar – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/sto-na-terasi-neimar/01.jpg",
+          "alt": "Sto na terasi, Neimar – fotografija 1"
+        },
+        {
+          "src": "/projects/sto-na-terasi-neimar/02.jpg",
+          "alt": "Sto na terasi, Neimar – fotografija 2"
+        }
+      ]
+    },
+    {
+      "id": "stan-belvil",
+      "title": "Stan Belvil",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": true,
+      "coverImage": {
+        "src": "/projects/stan-belvil/cover.jpg",
+        "alt": "Stan Belvil – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/stan-belvil/01.jpg",
+          "alt": "Stan Belvil – fotografija 1"
+        },
+        {
+          "src": "/projects/stan-belvil/02.jpg",
+          "alt": "Stan Belvil – fotografija 2"
+        },
+        {
+          "src": "/projects/stan-belvil/03.jpg",
+          "alt": "Stan Belvil – fotografija 3"
+        },
+        {
+          "src": "/projects/stan-belvil/04.jpg",
+          "alt": "Stan Belvil – fotografija 4"
+        },
+        {
+          "src": "/projects/stan-belvil/05.jpg",
+          "alt": "Stan Belvil – fotografija 5"
+        },
+        {
+          "src": "/projects/stan-belvil/06.jpg",
+          "alt": "Stan Belvil – fotografija 6"
+        }
+      ]
+    },
+    {
+      "id": "stan-visnjicka-banja",
+      "title": "Stan Višnjička Banja",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/stan-visnjicka-banja/cover.jpg",
+        "alt": "Stan Višnjička Banja – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/stan-visnjicka-banja/01.jpg",
+          "alt": "Stan Višnjička Banja – fotografija 1"
+        },
+        {
+          "src": "/projects/stan-visnjicka-banja/02.jpg",
+          "alt": "Stan Višnjička Banja – fotografija 2"
+        },
+        {
+          "src": "/projects/stan-visnjicka-banja/03.jpg",
+          "alt": "Stan Višnjička Banja – fotografija 3"
+        },
+        {
+          "src": "/projects/stan-visnjicka-banja/04.jpg",
+          "alt": "Stan Višnjička Banja – fotografija 4"
+        },
+        {
+          "src": "/projects/stan-visnjicka-banja/05.jpg",
+          "alt": "Stan Višnjička Banja – fotografija 5"
+        },
+        {
+          "src": "/projects/stan-visnjicka-banja/06.jpg",
+          "alt": "Stan Višnjička Banja – fotografija 6"
+        }
+      ]
+    },
+    {
+      "id": "stan-branicevska",
+      "title": "Stan Braničevska",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/stan-branicevska/cover.jpg",
+        "alt": "Stan Braničevska – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/stan-branicevska/01.jpg",
+          "alt": "Stan Braničevska – fotografija 1"
+        },
+        {
+          "src": "/projects/stan-branicevska/02.jpg",
+          "alt": "Stan Braničevska – fotografija 2"
+        },
+        {
+          "src": "/projects/stan-branicevska/03.jpg",
+          "alt": "Stan Braničevska – fotografija 3"
+        },
+        {
+          "src": "/projects/stan-branicevska/04.jpg",
+          "alt": "Stan Braničevska – fotografija 4"
+        },
+        {
+          "src": "/projects/stan-branicevska/05.jpg",
+          "alt": "Stan Braničevska – fotografija 5"
+        },
+        {
+          "src": "/projects/stan-branicevska/06.jpg",
+          "alt": "Stan Braničevska – fotografija 6"
+        },
+        {
+          "src": "/projects/stan-branicevska/07.jpg",
+          "alt": "Stan Braničevska – fotografija 7"
+        },
+        {
+          "src": "/projects/stan-branicevska/08.jpg",
+          "alt": "Stan Braničevska – fotografija 8"
+        }
+      ]
+    },
+    {
+      "id": "stan-savograd",
+      "title": "Stan Savograd",
+      "category": "privatni",
+      "year": 2012,
+      "description": "",
+      "featured": true,
+      "coverImage": {
+        "src": "/projects/stan-savograd/cover.jpg",
+        "alt": "Stan Savograd – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/stan-savograd/01.jpg",
+          "alt": "Stan Savograd – fotografija 1"
+        },
+        {
+          "src": "/projects/stan-savograd/02.jpg",
+          "alt": "Stan Savograd – fotografija 2"
+        },
+        {
+          "src": "/projects/stan-savograd/03.jpg",
+          "alt": "Stan Savograd – fotografija 3"
+        },
+        {
+          "src": "/projects/stan-savograd/04.jpg",
+          "alt": "Stan Savograd – fotografija 4"
+        },
+        {
+          "src": "/projects/stan-savograd/05.jpg",
+          "alt": "Stan Savograd – fotografija 5"
+        }
+      ]
+    },
+    {
+      "id": "stan-borisavljeviceva",
+      "title": "Stan Borisavljevićeva",
+      "category": "privatni",
+      "year": 2013,
+      "description": "",
+      "featured": true,
+      "coverImage": {
+        "src": "/projects/stan-borisavljeviceva/cover.jpg",
+        "alt": "Stan Borisavljevićeva – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/stan-borisavljeviceva/01.jpg",
+          "alt": "Stan Borisavljevićeva – fotografija 1"
+        },
+        {
+          "src": "/projects/stan-borisavljeviceva/02.jpg",
+          "alt": "Stan Borisavljevićeva – fotografija 2"
+        },
+        {
+          "src": "/projects/stan-borisavljeviceva/03.jpg",
+          "alt": "Stan Borisavljevićeva – fotografija 3"
+        },
+        {
+          "src": "/projects/stan-borisavljeviceva/04.jpg",
+          "alt": "Stan Borisavljevićeva – fotografija 4"
+        },
+        {
+          "src": "/projects/stan-borisavljeviceva/05.jpg",
+          "alt": "Stan Borisavljevićeva – fotografija 5"
+        },
+        {
+          "src": "/projects/stan-borisavljeviceva/06.jpg",
+          "alt": "Stan Borisavljevićeva – fotografija 6"
+        },
+        {
+          "src": "/projects/stan-borisavljeviceva/07.jpg",
+          "alt": "Stan Borisavljevićeva – fotografija 7"
+        },
+        {
+          "src": "/projects/stan-borisavljeviceva/08.jpg",
+          "alt": "Stan Borisavljevićeva – fotografija 8"
+        },
+        {
+          "src": "/projects/stan-borisavljeviceva/09.jpg",
+          "alt": "Stan Borisavljevićeva – fotografija 9"
+        },
+        {
+          "src": "/projects/stan-borisavljeviceva/10.jpg",
+          "alt": "Stan Borisavljevićeva – fotografija 10"
+        },
+        {
+          "src": "/projects/stan-borisavljeviceva/11.jpg",
+          "alt": "Stan Borisavljevićeva – fotografija 11"
+        },
+        {
+          "src": "/projects/stan-borisavljeviceva/12.jpg",
+          "alt": "Stan Borisavljevićeva – fotografija 12"
+        },
+        {
+          "src": "/projects/stan-borisavljeviceva/13.jpg",
+          "alt": "Stan Borisavljevićeva – fotografija 13"
+        },
+        {
+          "src": "/projects/stan-borisavljeviceva/14.jpg",
+          "alt": "Stan Borisavljevićeva – fotografija 14"
+        },
+        {
+          "src": "/projects/stan-borisavljeviceva/15.jpg",
+          "alt": "Stan Borisavljevićeva – fotografija 15"
+        },
+        {
+          "src": "/projects/stan-borisavljeviceva/16.jpg",
+          "alt": "Stan Borisavljevićeva – fotografija 16"
+        },
+        {
+          "src": "/projects/stan-borisavljeviceva/17.jpg",
+          "alt": "Stan Borisavljevićeva – fotografija 17"
+        }
+      ]
+    },
+    {
+      "id": "stan-majke-jevrosime",
+      "title": "Stan Majke Jevrosime",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/stan-majke-jevrosime/01.jpg",
+        "alt": "Stan Majke Jevrosime – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/stan-majke-jevrosime/01.jpg",
+          "alt": "Stan Majke Jevrosime – fotografija 1"
+        },
+        {
+          "src": "/projects/stan-majke-jevrosime/02.jpg",
+          "alt": "Stan Majke Jevrosime – fotografija 2"
+        },
+        {
+          "src": "/projects/stan-majke-jevrosime/03.jpg",
+          "alt": "Stan Majke Jevrosime – fotografija 3"
+        },
+        {
+          "src": "/projects/stan-majke-jevrosime/04.jpg",
+          "alt": "Stan Majke Jevrosime – fotografija 4"
+        },
+        {
+          "src": "/projects/stan-majke-jevrosime/05.jpg",
+          "alt": "Stan Majke Jevrosime – fotografija 5"
+        },
+        {
+          "src": "/projects/stan-majke-jevrosime/06.jpg",
+          "alt": "Stan Majke Jevrosime – fotografija 6"
+        },
+        {
+          "src": "/projects/stan-majke-jevrosime/07.jpg",
+          "alt": "Stan Majke Jevrosime – fotografija 7"
+        },
+        {
+          "src": "/projects/stan-majke-jevrosime/08.jpg",
+          "alt": "Stan Majke Jevrosime – fotografija 8"
+        },
+        {
+          "src": "/projects/stan-majke-jevrosime/09.jpg",
+          "alt": "Stan Majke Jevrosime – fotografija 9"
+        },
+        {
+          "src": "/projects/stan-majke-jevrosime/10.jpg",
+          "alt": "Stan Majke Jevrosime – fotografija 10"
+        },
+        {
+          "src": "/projects/stan-majke-jevrosime/11.jpg",
+          "alt": "Stan Majke Jevrosime – fotografija 11"
+        },
+        {
+          "src": "/projects/stan-majke-jevrosime/12.jpg",
+          "alt": "Stan Majke Jevrosime – fotografija 12"
+        },
+        {
+          "src": "/projects/stan-majke-jevrosime/13.jpg",
+          "alt": "Stan Majke Jevrosime – fotografija 13"
+        },
+        {
+          "src": "/projects/stan-majke-jevrosime/14.jpg",
+          "alt": "Stan Majke Jevrosime – fotografija 14"
+        },
+        {
+          "src": "/projects/stan-majke-jevrosime/15.jpg",
+          "alt": "Stan Majke Jevrosime – fotografija 15"
+        }
+      ]
+    },
+    {
+      "id": "stan-vozdovac",
+      "title": "Stan Vozdovac",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/stan-vozdovac/cover.jpg",
+        "alt": "Stan Vozdovac – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/stan-vozdovac/01.jpg",
+          "alt": "Stan Vozdovac – fotografija 1"
+        },
+        {
+          "src": "/projects/stan-vozdovac/02.jpg",
+          "alt": "Stan Vozdovac – fotografija 2"
+        },
+        {
+          "src": "/projects/stan-vozdovac/03.jpg",
+          "alt": "Stan Vozdovac – fotografija 3"
+        }
+      ]
+    },
+    {
+      "id": "stan-vozdovac-2",
+      "title": "Stan Vozdovac 2",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/stan-vozdovac-2/cover.jpg",
+        "alt": "Stan Vozdovac 2 – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/stan-vozdovac-2/01.jpg",
+          "alt": "Stan Vozdovac 2 – fotografija 1"
+        },
+        {
+          "src": "/projects/stan-vozdovac-2/02.jpg",
+          "alt": "Stan Vozdovac 2 – fotografija 2"
+        },
+        {
+          "src": "/projects/stan-vozdovac-2/03.jpg",
+          "alt": "Stan Vozdovac 2 – fotografija 3"
+        },
+        {
+          "src": "/projects/stan-vozdovac-2/04.jpg",
+          "alt": "Stan Vozdovac 2 – fotografija 4"
+        },
+        {
+          "src": "/projects/stan-vozdovac-2/05.jpg",
+          "alt": "Stan Vozdovac 2 – fotografija 5"
+        }
+      ]
+    },
+    {
+      "id": "stan-kalenic",
+      "title": "Stan Kalenić",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/stan-kalenic/cover.jpg",
+        "alt": "Stan Kalenić – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/stan-kalenic/01.jpg",
+          "alt": "Stan Kalenić – fotografija 1"
+        },
+        {
+          "src": "/projects/stan-kalenic/02.jpg",
+          "alt": "Stan Kalenić – fotografija 2"
+        },
+        {
+          "src": "/projects/stan-kalenic/03.jpg",
+          "alt": "Stan Kalenić – fotografija 3"
+        },
+        {
+          "src": "/projects/stan-kalenic/04.jpg",
+          "alt": "Stan Kalenić – fotografija 4"
+        },
+        {
+          "src": "/projects/stan-kalenic/05.jpg",
+          "alt": "Stan Kalenić – fotografija 5"
+        },
+        {
+          "src": "/projects/stan-kalenic/06.jpg",
+          "alt": "Stan Kalenić – fotografija 6"
+        }
+      ]
+    },
+    {
+      "id": "stan-vojvode-stepe",
+      "title": "Stan u Vojvode Stepe",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/stan-vojvode-stepe/cover.jpg",
+        "alt": "Stan u Vojvode Stepe – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/stan-vojvode-stepe/01.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 1"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/02.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 2"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/03.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 3"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/04.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 4"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/05.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 5"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/06.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 6"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/07.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 7"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/08.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 8"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/09.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 9"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/10.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 10"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/11.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 11"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/12.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 12"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/13.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 13"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/14.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 14"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/15.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 15"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/16.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 16"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/17.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 17"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/18.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 18"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/19.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 19"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/20.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 20"
+        },
+        {
+          "src": "/projects/stan-vojvode-stepe/21.jpg",
+          "alt": "Stan u Vojvode Stepe – fotografija 21"
+        }
+      ]
+    },
+    {
+      "id": "stan-bircaninova",
+      "title": "Stan u Birčaninovoj",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/stan-bircaninova/cover.jpg",
+        "alt": "Stan u Birčaninovoj – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/stan-bircaninova/01.jpg",
+          "alt": "Stan u Birčaninovoj – fotografija 1"
+        },
+        {
+          "src": "/projects/stan-bircaninova/02.jpg",
+          "alt": "Stan u Birčaninovoj – fotografija 2"
+        },
+        {
+          "src": "/projects/stan-bircaninova/03.jpg",
+          "alt": "Stan u Birčaninovoj – fotografija 3"
+        },
+        {
+          "src": "/projects/stan-bircaninova/04.jpg",
+          "alt": "Stan u Birčaninovoj – fotografija 4"
+        },
+        {
+          "src": "/projects/stan-bircaninova/05.jpg",
+          "alt": "Stan u Birčaninovoj – fotografija 5"
+        },
+        {
+          "src": "/projects/stan-bircaninova/06.jpg",
+          "alt": "Stan u Birčaninovoj – fotografija 6"
+        },
+        {
+          "src": "/projects/stan-bircaninova/07.jpg",
+          "alt": "Stan u Birčaninovoj – fotografija 7"
+        },
+        {
+          "src": "/projects/stan-bircaninova/08.jpg",
+          "alt": "Stan u Birčaninovoj – fotografija 8"
+        },
+        {
+          "src": "/projects/stan-bircaninova/09.jpg",
+          "alt": "Stan u Birčaninovoj – fotografija 9"
+        },
+        {
+          "src": "/projects/stan-bircaninova/10.jpg",
+          "alt": "Stan u Birčaninovoj – fotografija 10"
+        },
+        {
+          "src": "/projects/stan-bircaninova/11.jpg",
+          "alt": "Stan u Birčaninovoj – fotografija 11"
+        },
+        {
+          "src": "/projects/stan-bircaninova/12.jpg",
+          "alt": "Stan u Birčaninovoj – fotografija 12"
+        },
+        {
+          "src": "/projects/stan-bircaninova/13.jpg",
+          "alt": "Stan u Birčaninovoj – fotografija 13"
+        },
+        {
+          "src": "/projects/stan-bircaninova/14.jpg",
+          "alt": "Stan u Birčaninovoj – fotografija 14"
+        },
+        {
+          "src": "/projects/stan-bircaninova/15.jpg",
+          "alt": "Stan u Birčaninovoj – fotografija 15"
+        },
+        {
+          "src": "/projects/stan-bircaninova/16.jpg",
+          "alt": "Stan u Birčaninovoj – fotografija 16"
+        },
+        {
+          "src": "/projects/stan-bircaninova/17.jpg",
+          "alt": "Stan u Birčaninovoj – fotografija 17"
+        }
+      ]
+    },
+    {
+      "id": "stari-grad-stan-1",
+      "title": "Stari grad – stan 1",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/stari-grad-stan-1/cover.jpg",
+        "alt": "Stari grad – stan 1 – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/stari-grad-stan-1/01.jpg",
+          "alt": "Stari grad – stan 1 – fotografija 1"
+        },
+        {
+          "src": "/projects/stari-grad-stan-1/02.jpg",
+          "alt": "Stari grad – stan 1 – fotografija 2"
+        },
+        {
+          "src": "/projects/stari-grad-stan-1/03.jpg",
+          "alt": "Stari grad – stan 1 – fotografija 3"
+        },
+        {
+          "src": "/projects/stari-grad-stan-1/04.jpg",
+          "alt": "Stari grad – stan 1 – fotografija 4"
+        },
+        {
+          "src": "/projects/stari-grad-stan-1/05.jpg",
+          "alt": "Stari grad – stan 1 – fotografija 5"
+        },
+        {
+          "src": "/projects/stari-grad-stan-1/06.jpg",
+          "alt": "Stari grad – stan 1 – fotografija 6"
+        },
+        {
+          "src": "/projects/stari-grad-stan-1/07.jpg",
+          "alt": "Stari grad – stan 1 – fotografija 7"
+        }
+      ]
+    },
+    {
+      "id": "stari-grad-stan-2",
+      "title": "Stari grad – stan 2",
+      "category": "privatni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/stari-grad-stan-2/cover.jpg",
+        "alt": "Stari grad – stan 2 – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/stari-grad-stan-2/01.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 1"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/02.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 2"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/03.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 3"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/04.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 4"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/05.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 5"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/06.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 6"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/07.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 7"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/08.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 8"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/09.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 9"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/10.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 10"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/11.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 11"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/12.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 12"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/13.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 13"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/14.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 14"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/15.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 15"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/16.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 16"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/17.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 17"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/18.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 18"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/19.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 19"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/20.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 20"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/21.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 21"
+        },
+        {
+          "src": "/projects/stari-grad-stan-2/22.jpg",
+          "alt": "Stari grad – stan 2 – fotografija 22"
+        }
+      ]
+    },
+    {
+      "id": "apex",
+      "title": "APEX",
+      "category": "specijalni",
+      "year": null,
+      "description": "",
+      "featured": true,
+      "coverImage": {
+        "src": "/projects/apex/cover.jpg",
+        "alt": "APEX – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/apex/01.jpg",
+          "alt": "APEX – fotografija 1"
+        },
+        {
+          "src": "/projects/apex/02.jpg",
+          "alt": "APEX – fotografija 2"
+        },
+        {
+          "src": "/projects/apex/03.jpg",
+          "alt": "APEX – fotografija 3"
+        },
+        {
+          "src": "/projects/apex/04.jpg",
+          "alt": "APEX – fotografija 4"
+        }
+      ]
+    },
+    {
+      "id": "skart",
+      "title": "SKART",
+      "category": "specijalni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/skart/cover.jpg",
+        "alt": "SKART – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/skart/01.jpg",
+          "alt": "SKART – fotografija 1"
+        },
+        {
+          "src": "/projects/skart/02.jpg",
+          "alt": "SKART – fotografija 2"
+        },
+        {
+          "src": "/projects/skart/03.jpg",
+          "alt": "SKART – fotografija 3"
+        },
+        {
+          "src": "/projects/skart/04.jpg",
+          "alt": "SKART – fotografija 4"
+        },
+        {
+          "src": "/projects/skart/05.jpg",
+          "alt": "SKART – fotografija 5"
+        },
+        {
+          "src": "/projects/skart/06.jpg",
+          "alt": "SKART – fotografija 6"
+        },
+        {
+          "src": "/projects/skart/07.jpg",
+          "alt": "SKART – fotografija 7"
+        },
+        {
+          "src": "/projects/skart/08.jpg",
+          "alt": "SKART – fotografija 8"
+        },
+        {
+          "src": "/projects/skart/09.jpg",
+          "alt": "SKART – fotografija 9"
+        },
+        {
+          "src": "/projects/skart/10.jpg",
+          "alt": "SKART – fotografija 10"
+        },
+        {
+          "src": "/projects/skart/11.jpg",
+          "alt": "SKART – fotografija 11"
+        }
+      ]
+    },
+    {
+      "id": "polica-saksija-fontana",
+      "title": "Polica / saksija / fontana",
+      "category": "specijalni",
+      "year": null,
+      "description": "",
+      "featured": false,
+      "coverImage": {
+        "src": "/projects/polica-saksija-fontana/cover.jpg",
+        "alt": "Polica / saksija / fontana – naslovna fotografija"
+      },
+      "images": [
+        {
+          "src": "/projects/polica-saksija-fontana/01.jpg",
+          "alt": "Polica / saksija / fontana – fotografija 1"
+        }
+      ]
+    }
+  ]
+}

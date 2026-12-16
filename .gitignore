@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Lokalna tajna i lozinka
+.env
+.env.local
+
+# Otpremljene fotografije i privremeni fajlovi
+*.tmp
+!.env.example
+
+# Otpremljene fotografije (sadržaj sajta) – ne brisati
