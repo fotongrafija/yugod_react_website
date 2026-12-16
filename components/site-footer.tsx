@@ -13,9 +13,9 @@ export default function SiteFooter() {
             <Image
               src="/brand/logo.png"
               alt="YU-GOD d.o.o. logo"
-              width={700}
-              height={100}
-              className="h-10 w-auto"
+              width={538}
+              height={335}
+              className="h-14 w-auto"
             />
           </div>
           <p className="font-display text-2xl italic text-gold-soft">

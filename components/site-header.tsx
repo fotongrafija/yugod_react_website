@@ -30,10 +30,10 @@ export default function SiteHeader() {
           <Image
             src="/brand/logo.png"
             alt="YU-GOD d.o.o. – početna strana"
-            width={700}
-            height={100}
+            width={538}
+            height={335}
             priority
-            className="h-12 w-auto"
+            className="h-16 w-auto"
           />
         </Link>
 
