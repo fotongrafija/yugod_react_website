@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { redirect } from "next/navigation";
 import { isAdmin } from "@/lib/auth";
 import { getProjects } from "@/lib/projects";
@@ -10,5 +11,9 @@ export default async function AdminPage() {
 
   const projects = await getProjects();
 
-  return <AdminDashboard projects={projects} />;
+  return (
+    <Suspense fallback={<p className="p-10 text-stone">Učitavanje…</p>}>
+      <AdminDashboard projects={projects} />
+    </Suspense>
+  );
 }

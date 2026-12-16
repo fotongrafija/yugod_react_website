@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { apiRequest } from "@/app/admin/_components/api";
 import type { Project } from "@/lib/projects";
 import { CATEGORIES } from "@/lib/site";
@@ -9,12 +9,13 @@ type Props = {
   project?: Project;
   onSaved: (id: string) => void;
   onDeleted?: () => void;
+  onDirtyChange?: (dirty: boolean) => void;
 };
 
 const inputClass =
   "w-full rounded-xl border border-forest/20 bg-white px-4 py-3 text-base outline-none focus:border-gold focus:ring-2 focus:ring-gold/40";
 
-export default function ProjectForm({ project, onSaved, onDeleted }: Props) {
+export default function ProjectForm({ project, onSaved, onDeleted, onDirtyChange }: Props) {
   const [title, setTitle] = useState(project?.title ?? "");
   const [category, setCategory] = useState<string>(project?.category ?? CATEGORIES[0].id);
   const [year, setYear] = useState(project?.year ? String(project.year) : "");
@@ -22,6 +23,17 @@ export default function ProjectForm({ project, onSaved, onDeleted }: Props) {
   const [featured, setFeatured] = useState(project?.featured ?? false);
   const [busy, setBusy] = useState(false);
   const [status, setStatus] = useState<{ type: "ok" | "error"; text: string } | null>(null);
+
+  const dirty =
+    title !== (project?.title ?? "") ||
+    category !== (project?.category ?? CATEGORIES[0].id) ||
+    year !== (project?.year ? String(project.year) : "") ||
+    description !== (project?.description ?? "") ||
+    featured !== (project?.featured ?? false);
+
+  useEffect(() => {
+    onDirtyChange?.(dirty);
+  }, [dirty, onDirtyChange]);
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();

@@ -1,40 +1,98 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { useEffect, useMemo, useState } from "react";
 import { apiRequest } from "@/app/admin/_components/api";
 import ImageManager from "@/app/admin/_components/image-manager";
 import ProjectForm from "@/app/admin/_components/project-form";
 import type { Project } from "@/lib/projects";
-import { categoryLabel } from "@/lib/site";
+import { CATEGORIES, categoryLabel } from "@/lib/site";
+
+const PARAM = "projekat";
+const UNSAVED_MESSAGE = "Imate nesačuvane izmene. Da li želite da ih odbacite?";
 
 export default function AdminDashboard({ projects }: { projects: Project[] }) {
   const router = useRouter();
-  const [selectedId, setSelectedId] = useState<string | null>(projects[0]?.id ?? null);
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
+  const selectedId = searchParams.get(PARAM);
+
   const [creating, setCreating] = useState(false);
+  const [dirty, setDirty] = useState(false);
+  const [query, setQuery] = useState("");
+  const [categoryFilter, setCategoryFilter] = useState<string>("");
+
+  const sorted = useMemo(
+    () => [...projects].sort((a, b) => a.title.localeCompare(b.title, "sr")),
+    [projects],
+  );
+
+  const visible = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return sorted.filter(
+      (p) =>
+        (!categoryFilter || p.category === categoryFilter) &&
+        (!q || p.title.toLowerCase().includes(q)),
+    );
+  }, [sorted, query, categoryFilter]);
 
   const selected = creating ? null : (projects.find((p) => p.id === selectedId) ?? null);
 
+  useEffect(() => {
+    if (!dirty) return;
+    const warn = (event: BeforeUnloadEvent) => {
+      event.preventDefault();
+      event.returnValue = "";
+    };
+    window.addEventListener("beforeunload", warn);
+    return () => window.removeEventListener("beforeunload", warn);
+  }, [dirty]);
+
+  function confirmLeave() {
+    return !dirty || window.confirm(UNSAVED_MESSAGE);
+  }
+
+  function select(id: string | null) {
+    if (!confirmLeave()) return;
+    setDirty(false);
+    setCreating(false);
+    const params = new URLSearchParams(searchParams.toString());
+    if (id) params.set(PARAM, id);
+    else params.delete(PARAM);
+    const qs = params.toString();
+    router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+  }
+
+  function startCreating() {
+    if (!confirmLeave()) return;
+    setDirty(false);
+    setCreating(true);
+    router.replace(pathname, { scroll: false });
+  }
+
   async function logout() {
+    if (!confirmLeave()) return;
     await apiRequest("/api/admin/logout", { method: "POST" });
     router.replace("/admin/login");
     router.refresh();
   }
 
-  function startCreating() {
-    setCreating(true);
-    setSelectedId(null);
-  }
-
   function handleSaved(id: string) {
+    setDirty(false);
     setCreating(false);
-    setSelectedId(id);
+    const params = new URLSearchParams(searchParams.toString());
+    params.set(PARAM, id);
+    router.replace(`${pathname}?${params.toString()}`, { scroll: false });
     router.refresh();
   }
 
   function handleDeleted() {
-    setSelectedId(null);
+    setDirty(false);
+    const params = new URLSearchParams(searchParams.toString());
+    params.delete(PARAM);
+    const qs = params.toString();
+    router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
     router.refresh();
   }
 
@@ -44,6 +102,7 @@ export default function AdminDashboard({ projects }: { projects: Project[] }) {
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">YU-GOD administracija</p>
           <h1 className="mt-1 text-4xl">Izvedeni projekti</h1>
+          <p className="mt-2 text-sm text-stone">Ukupno projekata: {projects.length}</p>
         </div>
         <div className="flex flex-wrap items-center gap-3">
           <Link
@@ -72,19 +131,49 @@ export default function AdminDashboard({ projects }: { projects: Project[] }) {
         </div>
       </header>
 
-      <div className="mt-10 grid gap-8 lg:grid-cols-[300px_1fr]">
+      <div className="mt-10 grid gap-8 lg:grid-cols-[320px_1fr]">
         <nav aria-label="Lista projekata" className="lg:sticky lg:top-6 lg:self-start">
-          <ul className="grid max-h-[75vh] gap-2 overflow-y-auto pr-1">
-            {projects.map((project) => {
+          <div className="mb-4 grid gap-3">
+            <label htmlFor="admin-search" className="sr-only">
+              Pretraga projekata po nazivu
+            </label>
+            <input
+              id="admin-search"
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Pretraga po nazivu"
+              className="rounded-xl border border-forest/20 bg-white px-4 py-2.5 text-sm"
+            />
+            <label htmlFor="admin-category" className="sr-only">
+              Filter po kategoriji
+            </label>
+            <select
+              id="admin-category"
+              value={categoryFilter}
+              onChange={(e) => setCategoryFilter(e.target.value)}
+              className="rounded-xl border border-forest/20 bg-white px-4 py-2.5 text-sm"
+            >
+              <option value="">Sve kategorije</option>
+              {CATEGORIES.map((c) => (
+                <option key={c.id} value={c.id}>
+                  {c.label}
+                </option>
+              ))}
+            </select>
+            <p className="text-xs text-stone" aria-live="polite">
+              Prikazano: {visible.length} od {projects.length}
+            </p>
+          </div>
+
+          <ul className="grid max-h-[68vh] gap-2 overflow-y-auto pr-1">
+            {visible.map((project) => {
               const active = !creating && project.id === selectedId;
               return (
                 <li key={project.id}>
                   <button
                     type="button"
-                    onClick={() => {
-                      setCreating(false);
-                      setSelectedId(project.id);
-                    }}
+                    onClick={() => select(project.id)}
                     aria-current={active ? "true" : undefined}
                     className={`w-full rounded-xl px-4 py-3 text-left transition-colors ${
                       active ? "bg-forest text-white" : "bg-paper text-ink ring-1 ring-forest/10 hover:bg-forest/5"
@@ -94,11 +183,17 @@ export default function AdminDashboard({ projects }: { projects: Project[] }) {
                     <span className={`block text-xs ${active ? "text-white/75" : "text-stone"}`}>
                       {categoryLabel(project.category)}
                       {project.year ? ` · ${project.year}` : ""} · {project.images.length} foto
+                      {project.featured ? " · na početnoj" : ""}
                     </span>
                   </button>
                 </li>
               );
             })}
+            {visible.length === 0 && (
+              <li className="rounded-xl bg-paper p-4 text-sm text-stone ring-1 ring-forest/10">
+                Nema projekata za zadati filter.
+              </li>
+            )}
           </ul>
         </nav>
 
@@ -109,14 +204,25 @@ export default function AdminDashboard({ projects }: { projects: Project[] }) {
               <p className="text-stone">
                 Prvo sačuvajte osnovne podatke, a zatim ćete moći da dodate fotografije.
               </p>
-              <ProjectForm key="new" onSaved={handleSaved} />
+              <ProjectForm key="new" onSaved={handleSaved} onDirtyChange={setDirty} />
             </>
           ) : selected ? (
             <>
               <h2 id="editor-naslov" className="text-3xl">
                 Uređivanje: {selected.title}
               </h2>
-              <ProjectForm key={selected.id} project={selected} onSaved={() => router.refresh()} onDeleted={handleDeleted} />
+              {dirty && (
+                <p role="status" className="rounded-xl bg-gold-soft px-4 py-3 text-sm text-ink">
+                  Imate nesačuvane izmene.
+                </p>
+              )}
+              <ProjectForm
+                key={selected.id}
+                project={selected}
+                onSaved={() => handleSaved(selected.id)}
+                onDeleted={handleDeleted}
+                onDirtyChange={setDirty}
+              />
               <ImageManager key={selected.id} project={selected} />
             </>
           ) : (
