@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { revalidatePath } from "next/cache";
+import { serverError } from "@/lib/api-error";
 import { isAdmin } from "@/lib/auth";
 import { removeProjectUploads } from "@/lib/images";
 import {
@@ -24,12 +25,16 @@ export async function PUT(req: Request, { params }: Context) {
     return NextResponse.json({ error: input }, { status: 400 });
   }
 
-  const project = await updateProject(id, input);
-  if (!project) {
-    return NextResponse.json({ error: "Projekat nije pronađen." }, { status: 404 });
+  try {
+    const project = await updateProject(id, input);
+    if (!project) {
+      return NextResponse.json({ error: "Projekat nije pronađen." }, { status: 404 });
+    }
+    revalidatePath("/", "layout");
+    return NextResponse.json({ project });
+  } catch (error) {
+    return serverError("čuvanje projekta", error);
   }
-  revalidatePath("/", "layout");
-  return NextResponse.json({ project });
 }
 
 export async function DELETE(_req: Request, { params }: Context) {
@@ -38,11 +43,15 @@ export async function DELETE(_req: Request, { params }: Context) {
   }
 
   const { id } = await params;
-  const removed = await deleteProject(id);
-  if (!removed) {
-    return NextResponse.json({ error: "Projekat nije pronađen." }, { status: 404 });
+  try {
+    const removed = await deleteProject(id);
+    if (!removed) {
+      return NextResponse.json({ error: "Projekat nije pronađen." }, { status: 404 });
+    }
+    await removeProjectUploads(id);
+    revalidatePath("/", "layout");
+    return NextResponse.json({ ok: true });
+  } catch (error) {
+    return serverError("brisanje projekta", error);
   }
-  await removeProjectUploads(id);
-  revalidatePath("/", "layout");
-  return NextResponse.json({ ok: true });
 }

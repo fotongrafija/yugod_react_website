@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { revalidatePath } from "next/cache";
+import { serverError } from "@/lib/api-error";
 import { isAdmin } from "@/lib/auth";
 import { createProject, validateProjectInput } from "@/lib/projects";
 
@@ -16,7 +17,11 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: input }, { status: 400 });
   }
 
-  const project = await createProject(input);
-  revalidatePath("/", "layout");
-  return NextResponse.json({ project }, { status: 201 });
+  try {
+    const project = await createProject(input);
+    revalidatePath("/", "layout");
+    return NextResponse.json({ project }, { status: 201 });
+  } catch (error) {
+    return serverError("kreiranje projekta", error);
+  }
 }

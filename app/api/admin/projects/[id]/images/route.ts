@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { revalidatePath } from "next/cache";
+import { serverError } from "@/lib/api-error";
 import { isAdmin } from "@/lib/auth";
 import {
   removeUploadedFile,
@@ -47,16 +48,30 @@ export async function POST(req: Request, { params }: Context) {
   for (const [index, file] of files.entries()) {
     const alt =
       altText || `${project.title} – fotografija ${project.images.length + index + 1}`;
-    added.push(await saveProjectImage(id, file, alt));
+    try {
+      added.push(await saveProjectImage(id, file, alt));
+    } catch (error) {
+      if (error instanceof Error && /unsupported|input|corrupt|bad/i.test(error.message)) {
+        return NextResponse.json(
+          { error: `Fotografija „${file.name}“ nije ispravna ili je oštećena.` },
+          { status: 400 },
+        );
+      }
+      return serverError("otpremanje fotografije", error);
+    }
   }
 
-  const updated = await mutateProjectImages(id, (p) => ({
-    ...p,
-    images: [...p.images, ...added],
-    coverImage: p.coverImage ?? added[0],
-  }));
-  revalidatePath("/", "layout");
-  return NextResponse.json({ project: updated }, { status: 201 });
+  try {
+    const updated = await mutateProjectImages(id, (p) => ({
+      ...p,
+      images: [...p.images, ...added],
+      coverImage: p.coverImage ?? added[0],
+    }));
+    revalidatePath("/", "layout");
+    return NextResponse.json({ project: updated }, { status: 201 });
+  } catch (error) {
+    return serverError("čuvanje fotografija", error);
+  }
 }
 
 export async function PATCH(req: Request, { params }: Context) {
