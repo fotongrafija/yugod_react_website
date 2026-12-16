@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import ProjectGallery from "@/components/project-gallery";
 import { getProject } from "@/lib/projects";
 import { SITE, categoryLabel } from "@/lib/site";
 
@@ -96,30 +96,7 @@ export default async function ProjectPage({ params }: Props) {
             Galerija projekta {project.title}
           </h2>
           {images.length > 0 ? (
-            <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-              {images.map((image, index) => (
-                <li key={`${image.src}-${index}`}>
-                  <figure className="overflow-hidden rounded-2xl bg-paper ring-1 ring-forest/10">
-                    <a
-                      href={image.src}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="group relative block aspect-[4/3] overflow-hidden"
-                      aria-label={`Otvori fotografiju u punoj veličini: ${image.alt} (otvara se u novom tabu)`}
-                    >
-                      <Image
-                        src={image.src}
-                        alt={image.alt}
-                        fill
-                        sizes="(min-width: 1024px) 30vw, (min-width: 640px) 50vw, 100vw"
-                        className="object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transform-none"
-                      />
-                    </a>
-                    <figcaption className="sr-only">{image.alt}</figcaption>
-                  </figure>
-                </li>
-              ))}
-            </ul>
+            <ProjectGallery images={images} title={project.title} />
           ) : (
             <p className="text-stone">Fotografije za ovaj projekat uskoro stižu.</p>
           )}
