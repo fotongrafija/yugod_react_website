@@ -65,7 +65,11 @@ export default async function HomePage() {
           fill
           priority
           sizes="100vw"
-          className="-z-10 object-cover opacity-45"
+          className="-z-10 object-cover opacity-60"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-linear-to-r from-forest-deep via-forest-deep/70 to-forest-deep/10"
         />
         <div className="mx-auto flex min-h-[72vh] max-w-7xl flex-col justify-center gap-8 px-5 py-24 lg:px-8">
           <p className="text-sm font-semibold uppercase tracking-[0.3em] text-gold-soft">
@@ -107,12 +111,15 @@ export default async function HomePage() {
           </h2>
         </div>
         <ul className="mt-14 grid gap-6 md:grid-cols-3">
-          {services.map((service) => (
+          {services.map((service, index) => (
             <li key={service.title}>
               <Link
                 href={service.href}
-                className="group flex h-full flex-col gap-4 rounded-2xl bg-paper p-8 ring-1 ring-forest/10 transition-all hover:-translate-y-1 hover:shadow-lg motion-reduce:transform-none"
+                className="group flex h-full flex-col gap-4 rounded-2xl border-t-4 border-gold bg-paper p-8 ring-1 ring-forest/10 transition-all hover:-translate-y-1 hover:shadow-lg motion-reduce:transform-none"
               >
+                <span className="font-display text-5xl leading-none text-gold/60" aria-hidden="true">
+                  0{index + 1}
+                </span>
                 <span className="font-display text-3xl text-forest">{service.title}</span>
                 <span className="leading-relaxed text-stone">{service.text}</span>
                 <span className="mt-auto pt-4 text-sm font-semibold text-forest underline-offset-4 group-hover:underline">
@@ -141,7 +148,7 @@ export default async function HomePage() {
               Svi izvedeni projekti <span aria-hidden="true">→</span>
             </Link>
           </div>
-          <ul className="mt-14 grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+          <ul className="mt-14 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
             {featured.map((project) => (
               <li key={project.id}>
                 <ProjectCard project={project} />
