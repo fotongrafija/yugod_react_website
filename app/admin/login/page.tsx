@@ -1,12 +1,6 @@
-import { redirect } from "next/navigation";
-import { isAdmin } from "@/lib/auth";
 import LoginForm from "@/app/admin/_components/login-form";
 
-export const dynamic = "force-dynamic";
-
-export default async function LoginPage() {
-  if (await isAdmin()) redirect("/admin");
-
+export default function LoginPage() {
   return (
     <main id="glavni-sadrzaj" className="mx-auto flex min-h-screen max-w-md flex-col justify-center px-5 py-16">
       <div className="rounded-3xl bg-paper p-8 shadow-sm ring-1 ring-forest/10">

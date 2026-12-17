@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { apiRequest } from "@/app/admin/_components/api";
+import { useAdminData } from "@/app/admin/_components/admin-data";
 import ImageManager from "@/app/admin/_components/image-manager";
 import ProjectForm from "@/app/admin/_components/project-form";
 import type { Project } from "@/lib/projects";
@@ -16,6 +17,7 @@ const UNSAVED_MESSAGE = "Imate nesačuvane izmene. Da li želite da ih odbacite?
 
 export default function AdminDashboard({ projects }: { projects: Project[] }) {
   const router = useRouter();
+  const { reload } = useAdminData();
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const selectedId = searchParams.get(PARAM);
@@ -77,9 +79,8 @@ export default function AdminDashboard({ projects }: { projects: Project[] }) {
 
   async function logout() {
     if (!confirmLeave()) return;
-    await apiRequest("/api/admin/logout", { method: "POST" });
-    router.replace("/admin/login");
-    router.refresh();
+    await apiRequest("/api/logout.php", { method: "POST" });
+    router.replace("/admin/login/");
   }
 
   function handleSaved(id: string) {
@@ -88,7 +89,7 @@ export default function AdminDashboard({ projects }: { projects: Project[] }) {
     const params = new URLSearchParams(searchParams.toString());
     params.set(PARAM, id);
     router.replace(`${pathname}?${params.toString()}`, { scroll: false });
-    router.refresh();
+    void reload();
   }
 
   function handleDeleted() {
@@ -97,7 +98,7 @@ export default function AdminDashboard({ projects }: { projects: Project[] }) {
     params.delete(PARAM);
     const qs = params.toString();
     router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
-    router.refresh();
+    void reload();
   }
 
   return (

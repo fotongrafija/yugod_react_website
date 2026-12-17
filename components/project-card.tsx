@@ -7,7 +7,7 @@ export default function ProjectCard({ project }: { project: Project }) {
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-2xl bg-paper shadow-sm ring-1 ring-forest/10 transition-shadow hover:shadow-lg">
       <Link
-        href={`/izvedeni-projekti/${project.id}`}
+        href={`/izvedeni-projekti/${project.id}/`}
         className="flex h-full flex-col rounded-2xl"
       >
         <div className="relative aspect-[4/3] overflow-hidden bg-gold-soft/40">

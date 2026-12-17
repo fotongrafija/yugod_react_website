@@ -1,15 +1,15 @@
 "use client";
 
 import Image from "next/image";
-import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { apiRequest } from "@/app/admin/_components/api";
+import { useAdminData } from "@/app/admin/_components/admin-data";
 import type { Project } from "@/lib/projects";
 
 const ACCEPT = "image/jpeg,image/png,image/webp";
 
 export default function ImageManager({ project }: { project: Project }) {
-  const router = useRouter();
+  const { reload } = useAdminData();
   const [files, setFiles] = useState<FileList | null>(null);
   const [batchAlt, setBatchAlt] = useState("");
   const [altDrafts, setAltDrafts] = useState<Record<string, string>>({});
@@ -22,7 +22,7 @@ export default function ImageManager({ project }: { project: Project }) {
     try {
       await task();
       if (okText) setStatus({ type: "ok", text: okText });
-      router.refresh();
+      await reload();
     } catch (err) {
       setStatus({ type: "error", text: err instanceof Error ? err.message : "Došlo je do greške." });
     } finally {
@@ -38,11 +38,13 @@ export default function ImageManager({ project }: { project: Project }) {
     }
     const formElement = event.currentTarget;
     const form = new FormData();
-    Array.from(files).forEach((file) => form.append("files", file));
+    form.append("action", "upload");
+    form.append("id", project.id);
+    Array.from(files).forEach((file) => form.append("files[]", file));
     form.append("alt", batchAlt);
     run(
       async () => {
-        await apiRequest(`/api/admin/projects/${project.id}/images`, { method: "POST", body: form });
+        await apiRequest("/api/images.php", { method: "POST", body: form });
         setFiles(null);
         setBatchAlt("");
         formElement.reset();
@@ -51,26 +53,22 @@ export default function ImageManager({ project }: { project: Project }) {
     );
   }
 
-  function patchImage(src: string, body: Record<string, unknown>, okText?: string) {
-    run(
-      () =>
-        apiRequest(`/api/admin/projects/${project.id}/images`, {
-          method: "PATCH",
-          body: JSON.stringify({ src, ...body }),
-        }),
-      okText,
-    );
+  function sendImageAction(action: string, src: string, alt?: string) {
+    const form = new FormData();
+    form.append("action", action);
+    form.append("id", project.id);
+    form.append("src", src);
+    if (alt !== undefined) form.append("alt", alt);
+    return apiRequest("/api/images.php", { method: "POST", body: form });
+  }
+
+  function patchImage(src: string, body: { action?: string; alt?: string }, okText?: string) {
+    run(() => sendImageAction(body.action ?? "alt", src, body.alt), okText);
   }
 
   function removeImage(src: string) {
     if (!window.confirm("Da li sigurno želite da uklonite ovu fotografiju?")) return;
-    run(
-      () =>
-        apiRequest(`/api/admin/projects/${project.id}/images?src=${encodeURIComponent(src)}`, {
-          method: "DELETE",
-        }),
-      "Fotografija je uklonjena.",
-    );
+    run(() => sendImageAction("delete", src), "Fotografija je uklonjena.");
   }
 
   return (

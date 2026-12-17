@@ -1,124 +1,111 @@
-# YU-GOD – sajt (Next.js)
+# YU-GOD – sajt
 
-Redizajniran sajt za **YU-GOD d.o.o.** (enterijeri po meri, Zemun).
-Javni deo sajta, admin panel za izvedene projekte (`/admin`) i sve potrebne fajlove za hosting su u ovom folderu.
+Sajt za **YU-GOD d.o.o.** (enterijeri po meri, Zemun).
 
-## Šta sadrži
+Sajt radi na **običnom (starter) hostingu**, bez Node.js-a. Javne stranice su statičke HTML stranice
+(Next.js izvoz). Admin panel i čuvanje podataka rade preko **PHP-a**, koji ima svaki cPanel paket.
 
-| Putanja | Šta je |
-| --- | --- |
-| `/` | Početna strana sa motom „Vaš projekat je naša odgovornost“ |
-| `/o-nama` | Priča i tim |
-| `/izvedeni-projekti` | Lista projekata sa filterom po kategoriji |
-| `/izvedeni-projekti/[slug]` | Detalj projekta sa galerijom |
-| `/saradnici` | Firme sa kojima sarađujemo |
-| `/proizvodni-pogon` | Proizvodni pogon |
-| `/kontakt` | Kontakt podaci i pravna dokumenta (PDF) |
-| `/admin` | Administracija projekata (zaštićeno lozinkom) |
-| `/sitemap.xml`, `/robots.txt` | SEO |
+## Kako je složeno
 
-## Zahtevi
+| Deo | Gde je | Šta radi |
+| --- | --- | --- |
+| Javni sajt | `app/`, `components/` (Next.js) | Gradi se u `out/` |
+| Admin | `app/admin/` (Next.js, u pregledaču) | Poziva PHP API |
+| PHP API | `public/api/*.php` | Prijava, projekti, fotografije |
+| Podaci projekata | `/home/<nalog>/yugod-data/projects.json` | **Van** `public_html`, ne briše se pri uploadu |
+| Fotografije admina | `public_html/uploads/` | Servira ih Apache |
+| Početni podaci | `public/api/seed/projects.json` | Koristi se kad nema podataka na serveru |
 
-- **Node.js 22 LTS** (verzija 20.9 ne radi sa Next.js 16 i `sharp`-om)
-- npm (dolazi uz Node.js)
-- VS Code (preporučeno)
+Na serveru ostaje samo folder `out/` (sadržaj se kopira u `public_html`).
 
 ## Pokretanje lokalno (VS Code)
 
-1. Otvorite folder `YuGod_website_REACT` u VS Code-u.
-2. Otvorite terminal (`Terminal → New Terminal`) i pokrenite:
-   ```bash
-   npm install
-   npm run dev
-   ```
-3. Otvorite http://localhost:3000
-4. Admin: http://localhost:3000/admin – lozinka je u fajlu `.env.local` (`ADMIN_PASSWORD`).
+Potreban je **Node.js 22** i **PHP 8.x** (za admin).
 
-Probna produkcijska verzija lokalno:
 ```bash
-npm run build
-npm run cpanel        # pokreće server.js na http://localhost:3000
+npm install
+cp .env.example .env.local       # zatim u .env.local proverite NEXT_PUBLIC_SITE_URL
+npm run build                    # pravi statički sajt u folderu out/
+npm run serve                    # pokreće http://localhost:8000 (PHP server)
 ```
 
-## Admin panel – dodavanje i izmena projekata
+- Sajt: http://localhost:8000
+- Admin: http://localhost:8000/admin/
+- Lokalni podaci admina idu u `yugod-data/` (nije na GitHub-u).
 
-1. Otvorite `/admin` i prijavite se lozinkom.
-2. **+ Novi projekat** → unesite naziv, kategoriju, godinu i opis → **Sačuvaj i nastavi na fotografije**.
-3. U delu **Fotografije** otpremite jednu ili više slika (JPG, PNG, WebP, do 15 MB po slici). Slike se automatski smanjuju i optimizuju.
-4. Za svaku fotografiju:
-   - unesite **alt tekst** (opis slike za pretraživače i čitače ekrana),
-   - **Postavi kao naslovnu** – naslovna slika se prikazuje na listi projekata,
-   - **← Levo / Desno →** – promena redosleda,
-   - **Ukloni** – brisanje fotografije.
-5. Projekat označen kao „Prikaži na početnoj strani“ pojavljuje se u sekciji „Izdvojeni projekti“.
-6. Izmene su odmah vidljive na sajtu.
+Na macOS-u PHP možete instalirati sa `brew install php`.
+`npm run dev` prikazuje sajt, ali admin i lista projekata zahtevaju PHP, pa koristite `npm run serve`.
 
-Lozinku promenite u `.env` (na serveru) i `.env.local` (lokalno), pa restartujte aplikaciju.
+## Lozinka za admin
 
-## Podešavanja (`.env` / `.env.local`)
+Lozinka se čuva kao heš u `public/api/config.php`. Novu lozinku napravite komandom:
 
-Kopirajte `.env.example` i popunite:
-
-| Promenljiva | Značenje |
-| --- | --- |
-| `ADMIN_PASSWORD` | Lozinka za `/admin` |
-| `SESSION_SECRET` | Tajni ključ za sesije, najmanje 32 karaktera (generišite komandom iz `.env.example`) |
-| `NEXT_PUBLIC_SITE_URL` | Javna adresa sajta, npr. `https://yugod.rs` (**mora biti podešena pre `npm run build`**) |
-
-Fajlovi `.env` i `.env.local` se **ne smeju** slati na GitHub.
-
-## Struktura foldera
-
-```
-app/                    stranice i API rute
-  (site)/               javne stranice (zaglavlje, podnožje, SEO)
-  admin/                administracija (prijava, lista, forma, fotografije)
-  api/admin/            API za prijavu i upravljanje projektima/fotografijama
-  uploads/[...path]/    servira otpremljene fotografije
-components/             zajedničke komponente (zaglavlje, podnožje, kartica projekta…)
-lib/                    podaci o sajtu, projekti, prijava, obrada slika
-data/projects.json      svi projekti (tekst i putanje do slika)
-public/                 logo, fotografije tima, proizvodnog pogona, PDF dokumenta, stare fotografije projekata
-storage/uploads/        fotografije koje dodaje administrator (ne brisati)
-server.js               ulazna tačka za cPanel (Node.js App)
+```bash
+php -r "echo password_hash('nova-lozinka', PASSWORD_DEFAULT);"
 ```
 
-## Postavljanje na unlimited.rs (cPanel, `public_html`)
+Dobijeni tekst zamenite u `ADMIN_PASSWORD_HASH` i ponovo pokrenite `npm run build`
+(ili izmenite fajl direktno na serveru, bez build-a). **Promenite podrazumevanu lozinku pre prve prijave na serveru.**
 
-> Pre svega napravite **rezervnu kopiju starog sajta** (cPanel → Backup), jer ćemo zameniti sadržaj `public_html`.
+## Admin – dodavanje i izmena projekata
 
-1. **Proverite paket:** u cPanel-u mora postojati **„Setup Node.js App“**. Ako ga nema, javite se podršci unlimited.rs da omoguće Node.js za vaš paket.
-2. **Pripremite fajl `.env`** u ovom folderu (kopirajte `.env.example`) i upišite:
-   - `ADMIN_PASSWORD` – nova, jaka lozinka,
-   - `SESSION_SECRET` – nasumičan tekst od najmanje 32 karaktera,
-   - `NEXT_PUBLIC_SITE_URL=https://yugod.rs`.
-3. **Obrišite stare fajlove iz `public_html`** (`index.html`, `about_us.html`, `style.css`, `images/`, `realized_projects/`… – sve što je bilo sa starog sajta). Ako ostane `index.html`, on može da ima prednost nad novim sajtom.
-4. **Otpremite sadržaj ovog foldera u `public_html`** (File Manager ili FTP). Ne otpremajte `node_modules` i `.next` – nastaće na serveru.
-5. U cPanel-u otvorite **Setup Node.js App → Create Application**:
-   - **Node.js version:** 22.x
-   - **Application mode:** Production
-   - **Application root:** `public_html`
-   - **Application URL:** `yugod.rs`
-   - **Application startup file:** `server.js`
-   - kliknite **Create**.
-6. U istom meniju kliknite **Run NPM Install**, zatim otvorite **cPanel → Terminal** i pokrenite:
-   ```bash
-   cd public_html
-   source /home/<VAŠ_NALOG>/nodevenv/public_html/22/bin/activate   # putanju prikazuje cPanel na vrhu stranice aplikacije
-   npm run build
-   ```
-7. Vratite se u **Setup Node.js App** i kliknite **Restart**.
-8. Proverite: https://yugod.rs i https://yugod.rs/admin.
+1. Prijavite se na `/admin/`.
+2. **+ Novi projekat** → naziv, kategorija, godina, opis → **Sačuvaj i nastavi na fotografije**.
+3. Tab **Fotografije**: otpremite JPG, PNG ili WebP (do 15 MB). Slike se automatski smanjuju (do 1400 px).
+4. Za svaku fotografiju: alt tekst, **Postavi kao naslovnu**, **← Levo / Desno →**, **Ukloni**.
+5. „Prikaži na početnoj“ izdvaja projekat na početnoj strani.
 
-Svaka izmena sadržaja na serveru (novi projekti, fotografije) čuva se u `data/projects.json` i `storage/uploads/`. **Redovno pravite rezervnu kopiju tih foldera** (ili koristite GitHub, vidi dole).
+Izmene su odmah vidljive na sajtu.
 
-## SEO i semantika
+## Postavljanje na unlimited.rs (starter paket)
 
-- Jedan `h1` po stranici, semantični elementi (`header`, `nav`, `main`, `section`, `article`, `figure`, `address`), skip link i `lang="sr"`.
-- Svaka fotografija ima alt tekst (admin ga unosi za svaku sliku); dekorativni elementi su skriveni od čitača ekrana.
-- Meta naslovi i opisi po stranici, Open Graph, kanonske adrese, `sitemap.xml`, `robots.txt` i JSON-LD podaci (`HomeAndConstructionBusiness`, `BreadcrumbList`).
-- Posle postavljanja dodajte sajt u **Google Search Console** i pošaljite `https://yugod.rs/sitemap.xml`.
+> Pre svega napravite **rezervnu kopiju starog sajta** (cPanel → Backup).
 
-## Git / backup
+1. **PHP:** cPanel → *Select PHP Version*: izaberite PHP 8.1 ili noviji i uključite ekstenziju **gd**
+   (i **exif**, ako je dostupna). Ako GD nije uključen, otpremanje fotografija neće raditi.
+2. **Lozinka:** promenite lozinku (vidi gore).
+3. **Build:** u `.env.local` postavite `NEXT_PUBLIC_SITE_URL=https://yugod.rs`, zatim `npm run build`.
+4. **Obrišite stari sajt** iz `public_html` (`index.html`, `about_us.html`, `images/`, `realized_projects/`…).
+5. **Otpremite sadržaj foldera `out/`** u `public_html` (File Manager → Upload, ili FTP).
+   Folder `out/` sadrži i `api/`, `uploads/` i `.htaccess`. Ne otpremajte `node_modules`, `app/`, `components/`.
+6. Folder `/home/<nalog>/yugod-data` PHP sam napravi pri prvoj prijavi. Ako upload ne može da napravi folder,
+   napravite ga ručno sa dozvolama 755 u `/home/<nalog>/`.
+7. **Dozvole:** `public_html/uploads/` i `/home/<nalog>/yugod-data/` moraju da budu upisivi za PHP (755 je obično dovoljno).
+8. **HTTPS:** cPanel → *SSL/TLS Status* (AutoSSL / Let's Encrypt). Zatim u `public_html/.htaccess`
+   otkomentarišite dva reda za preusmeravanje na HTTPS.
+9. Proverite: https://yugod.rs i https://yugod.rs/admin/.
 
-Kod je pod verzijom kontrole (Git). Vidi uputstvo koje je dato uz repozitorijum na GitHub-u.
+**Ponovni upload pri izmeni sajta:** otpremite ponovo samo novi `out/` sadržaj. Podaci (`yugod-data/`) i fotografije
+admina (`uploads/`) ostaju, jer su van izvoza ili se ne prepisuju.
+
+## Backup
+
+- Kod: GitHub (repozitorijum).
+- **Sadržaj sa servera** (izmene admina): redovno preuzmite `/home/<nalog>/yugod-data/projects.json`
+  i folder `public_html/uploads/` (File Manager). Bez toga, izgubljeni podaci na serveru se ne mogu vratiti iz GitHub-a.
+
+## Poznata ograničenja statičkog izvoza
+
+- Lista i stranice projekata učitavaju se u pregledaču (`/api/projects.php`), pa su nove izmene odmah vidljive.
+- Meta podaci (naslov, opis) i sitemap za projekte nastaju pri build-u. Novi projekti se u sitemap-u pojavljuju
+  posle sledećeg build-a. Stranice novih projekata prosleđuje `.htaccess` na stranicu `_`, koja učitava projekat u pregledaču.
+- Google indeksira sadržaj koji se učitava u pregledaču, ali sa manjom pouzdanošću nego statički HTML.
+  Za maksimalan SEO, nakon većih izmena pokrenite build i ponovo otpremite `out/`.
+
+## Struktura
+
+```
+app/                 stranice (Next.js), admin u app/admin/
+components/          zajedničke komponente
+lib/                 podaci o sajtu, tipovi projekata, učitavanje podataka
+public/              statički fajlovi (logo, fotografije, PDF, stari projekti)
+public/api/          PHP API (config.php, _bootstrap.php, login.php, projects.php, images.php…)
+public/api/seed/     početni podaci projekata
+public/.htaccess     Apache pravila (404, fallback za nove projekte, keš)
+out/                 generisani sajt (upload na server)
+yugod-data/          lokalni podaci admina (samo lokalno)
+```
+
+## Git
+
+Repozitorijum: https://github.com/fotongrafija/yugod_react_website

@@ -88,3 +88,7 @@ export const DOCUMENTS = [
     label: "Potvrda o PDV registraciji",
   },
 ] as const;
+
+export function isCategoryId(value: string): value is CategoryId {
+  return CATEGORIES.some((c) => c.id === value);
+}

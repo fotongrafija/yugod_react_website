@@ -15,12 +15,11 @@ export default function LoginForm() {
     setError(null);
     setLoading(true);
     try {
-      await apiRequest("/api/admin/login", {
+      await apiRequest("/api/login.php", {
         method: "POST",
         body: JSON.stringify({ password }),
       });
-      router.replace("/admin");
-      router.refresh();
+      router.replace("/admin/");
     } catch (err) {
       setError(err instanceof Error ? err.message : "Prijava nije uspela.");
       setLoading(false);

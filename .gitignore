@@ -49,3 +49,7 @@ next-env.d.ts
 !.env.example
 
 # Otpremljene fotografije (sadržaj sajta) – ne brisati
+
+# Izvoz sajta (generiše se pri build-u) i lokalni podaci admina
+/out/
+/yugod-data/

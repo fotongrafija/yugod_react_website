@@ -48,16 +48,16 @@ export default function ProjectForm({ project, onSaved, onDeleted, onDirtyChange
     };
     try {
       if (project) {
-        await apiRequest(`/api/admin/projects/${project.id}`, {
-          method: "PUT",
-          body: JSON.stringify(payload),
+        await apiRequest("/api/projects.php", {
+          method: "POST",
+          body: JSON.stringify({ ...payload, action: "update", id: project.id }),
         });
         setStatus({ type: "ok", text: "Izmene su sačuvane." });
         onSaved(project.id);
       } else {
-        const data = await apiRequest<{ project: Project }>("/api/admin/projects", {
+        const data = await apiRequest<{ project: Project }>("/api/projects.php", {
           method: "POST",
-          body: JSON.stringify(payload),
+          body: JSON.stringify({ ...payload, action: "create" }),
         });
         onSaved(data.project.id);
       }
@@ -76,7 +76,10 @@ export default function ProjectForm({ project, onSaved, onDeleted, onDirtyChange
     if (!confirmed) return;
     setBusy(true);
     try {
-      await apiRequest(`/api/admin/projects/${project.id}`, { method: "DELETE" });
+      await apiRequest("/api/projects.php", {
+        method: "POST",
+        body: JSON.stringify({ action: "delete", id: project.id }),
+      });
       onDeleted?.();
     } catch (err) {
       setStatus({ type: "error", text: err instanceof Error ? err.message : "Brisanje nije uspelo." });

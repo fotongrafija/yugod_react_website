@@ -1,11 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import ProjectCard from "@/components/project-card";
-import { getFeaturedProjects } from "@/lib/projects";
+import FeaturedProjects from "@/components/featured-projects";
 import { SITE } from "@/lib/site";
-
-export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: { absolute: `${SITE.name} | ${SITE.slogan}` },
@@ -50,9 +47,7 @@ const steps = [
   },
 ];
 
-export default async function HomePage() {
-  const featured = await getFeaturedProjects(3);
-
+export default function HomePage() {
   return (
     <>
       <section
@@ -148,13 +143,9 @@ export default async function HomePage() {
               Svi izvedeni projekti <span aria-hidden="true">→</span>
             </Link>
           </div>
-          <ul className="mt-14 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {featured.map((project) => (
-              <li key={project.id}>
-                <ProjectCard project={project} />
-              </li>
-            ))}
-          </ul>
+          <div className="mt-14">
+            <FeaturedProjects />
+          </div>
         </div>
       </section>
 
