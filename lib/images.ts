@@ -1,6 +1,5 @@
 import { promises as fs } from "fs";
 import path from "path";
-import sharp from "sharp";
 import type { ProjectImage } from "@/lib/projects";
 
 const MAX_BYTES = 15 * 1024 * 1024;
@@ -8,6 +7,19 @@ const MAX_SIDE = 1400;
 const ALLOWED = new Set(["image/jpeg", "image/png", "image/webp"]);
 const STORAGE_DIR = path.join(process.cwd(), "storage", "uploads");
 export const UPLOAD_PREFIX = "/uploads/";
+
+export class ImageProcessingUnavailableError extends Error {}
+
+async function loadSharp() {
+  try {
+    return (await import("sharp")).default;
+  } catch (error) {
+    throw new ImageProcessingUnavailableError(
+      "Obrada fotografija nije dostupna na ovoj verziji Node.js-a. Pokrenite sajt sa Node.js 22 ili novijim.",
+      { cause: error },
+    );
+  }
+}
 
 export function validateImageFile(file: File): string | null {
   if (!ALLOWED.has(file.type)) return "Dozvoljeni formati su JPG, PNG i WebP.";
@@ -20,6 +32,7 @@ export async function saveProjectImage(
   file: File,
   alt: string,
 ): Promise<ProjectImage> {
+  const sharp = await loadSharp();
   const input = Buffer.from(await file.arrayBuffer());
   const output = await sharp(input, { failOn: "none" })
     .rotate()

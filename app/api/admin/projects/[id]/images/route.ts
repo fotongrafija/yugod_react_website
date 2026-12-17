@@ -3,6 +3,7 @@ import { revalidatePath } from "next/cache";
 import { serverError } from "@/lib/api-error";
 import { isAdmin } from "@/lib/auth";
 import {
+  ImageProcessingUnavailableError,
   removeUploadedFile,
   saveProjectImage,
   validateImageFile,
@@ -51,6 +52,9 @@ export async function POST(req: Request, { params }: Context) {
     try {
       added.push(await saveProjectImage(id, file, alt));
     } catch (error) {
+      if (error instanceof ImageProcessingUnavailableError) {
+        return NextResponse.json({ error: error.message }, { status: 503 });
+      }
       if (error instanceof Error && /unsupported|input|corrupt|bad/i.test(error.message)) {
         return NextResponse.json(
           { error: `Fotografija „${file.name}“ nije ispravna ili je oštećena.` },
