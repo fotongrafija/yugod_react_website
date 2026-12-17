@@ -53,3 +53,4 @@ next-env.d.ts
 # Izvoz sajta (generiše se pri build-u) i lokalni podaci admina
 /out/
 /yugod-data/
+/yugod-deploy.zip
