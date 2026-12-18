@@ -50,50 +50,54 @@ const steps = [
 export default function HomePage() {
   return (
     <>
-      <section
-        aria-labelledby="hero-naslov"
-        className="relative isolate overflow-hidden bg-forest-deep text-white"
-      >
-        <Image
-          src="/projects/sun-moon-and-stars/cover.jpg"
-          alt="Enterijer restorana Sun Moon & Stars u Nušićevoj ulici, izrađen po meri"
-          fill
-          priority
-          sizes="100vw"
-          className="-z-10 object-cover opacity-60"
-        />
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 -z-10 bg-linear-to-r from-forest-deep via-forest-deep/70 to-forest-deep/10"
-        />
-        <div className="mx-auto flex min-h-[72vh] max-w-7xl flex-col justify-center gap-8 px-5 py-24 lg:px-8">
-          <p className="text-sm font-semibold uppercase tracking-[0.3em] text-gold-soft">
-            Enterijeri po meri · Zemun, Beograd
-          </p>
-          <h1
-            id="hero-naslov"
-            className="max-w-4xl text-5xl leading-[1.05] text-white sm:text-6xl lg:text-7xl"
-          >
-            Vaš projekat je naša odgovornost
-          </h1>
-          <p className="max-w-2xl text-lg leading-relaxed text-white/85 sm:text-xl">
-            Projektujemo, izrađujemo i montiramo enterijere za stanove, poslovne
-            prostore i restorane. Sve radimo u našoj stolarskoj radionici, pa
-            znamo tačno šta predajemo.
-          </p>
-          <div className="flex flex-wrap gap-4">
-            <Link
-              href="/izvedeni-projekti"
-              className="inline-flex items-center rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-white shadow-lg transition-colors hover:bg-gold/90"
+      <section aria-labelledby="hero-naslov" className="relative isolate overflow-hidden bg-paper">
+        <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 lg:grid-cols-[1.05fr_1fr] lg:gap-16 lg:px-8 lg:py-24">
+          <div className="space-y-8">
+            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-gold">
+              Enterijeri po meri · Zemun, Beograd
+            </p>
+            <h1
+              id="hero-naslov"
+              className="text-5xl leading-[1.05] text-forest sm:text-6xl lg:text-7xl"
             >
-              Pogledajte izvedene projekte
-            </Link>
-            <Link
-              href="/kontakt"
-              className="inline-flex items-center rounded-full border border-white/60 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-forest"
-            >
-              Zakažite konsultacije
-            </Link>
+              Vaš projekat je naša odgovornost
+            </h1>
+            <p className="max-w-xl text-lg leading-relaxed text-stone sm:text-xl">
+              Projektujemo, izrađujemo i montiramo enterijere za stanove, poslovne
+              prostore i restorane. Sve radimo u našoj stolarskoj radionici, pa
+              znamo tačno šta predajemo.
+            </p>
+            <div className="flex flex-wrap gap-4">
+              <Link
+                href="/izvedeni-projekti/"
+                className="inline-flex items-center rounded-full bg-forest px-7 py-3.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-forest-deep"
+              >
+                Pogledajte izvedene projekte
+              </Link>
+              <Link
+                href="/kontakt/"
+                className="inline-flex items-center rounded-full border border-forest/30 px-7 py-3.5 text-sm font-semibold text-forest transition-colors hover:bg-forest hover:text-white"
+              >
+                Zakažite konsultacije
+              </Link>
+            </div>
+          </div>
+
+          <div className="relative">
+            <div
+              aria-hidden="true"
+              className="absolute -bottom-6 -left-6 -z-10 h-full w-full rounded-[2rem] bg-gold-soft"
+            />
+            <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] shadow-xl sm:aspect-[5/4]">
+              <Image
+                src="/projects/sun-moon-and-stars/cover.jpg"
+                alt="Enterijer restorana Sun Moon & Stars u Nušićevoj ulici, izrađen po meri"
+                fill
+                priority
+                sizes="(min-width: 1024px) 45vw, 100vw"
+                className="object-cover"
+              />
+            </div>
           </div>
         </div>
       </section>
@@ -110,7 +114,7 @@ export default function HomePage() {
             <li key={service.title}>
               <Link
                 href={service.href}
-                className="group flex h-full flex-col gap-4 rounded-2xl border-t-4 border-gold bg-paper p-8 ring-1 ring-forest/10 transition-all hover:-translate-y-1 hover:shadow-lg motion-reduce:transform-none"
+                className="group flex h-full flex-col gap-4 rounded-2xl border-t-4 border-gold bg-paper p-8 ring-1 ring-forest/10 transition-[transform,box-shadow] hover:-translate-y-1 hover:shadow-lg motion-reduce:transform-none"
               >
                 <span className="font-display text-5xl leading-none text-gold/60" aria-hidden="true">
                   0{index + 1}
